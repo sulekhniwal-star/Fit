@@ -8,31 +8,31 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   group('Text Scaling & High Dynamic Font Scale Support', () {
-    testWidgets('TextScaleHelper correctly reads and identifies scale factors',
-        (WidgetTester tester) async {
-      double? scaleFactor;
-      bool? isLarge;
+    testWidgets(
+      'TextScaleHelper correctly reads and identifies scale factors',
+      (WidgetTester tester) async {
+        double? scaleFactor;
+        bool? isLarge;
 
-      await tester.pumpWidget(
-        MaterialApp(
-          home: MediaQuery(
-            data: const MediaQueryData(
-              textScaler: TextScaler.linear(1.5),
-            ),
-            child: Builder(
-              builder: (context) {
-                scaleFactor = TextScaleHelper.getScaleFactor(context);
-                isLarge = TextScaleHelper.isLargeTextScale(context);
-                return const SizedBox();
-              },
+        await tester.pumpWidget(
+          MaterialApp(
+            home: MediaQuery(
+              data: const MediaQueryData(textScaler: TextScaler.linear(1.5)),
+              child: Builder(
+                builder: (context) {
+                  scaleFactor = TextScaleHelper.getScaleFactor(context);
+                  isLarge = TextScaleHelper.isLargeTextScale(context);
+                  return const SizedBox();
+                },
+              ),
             ),
           ),
-        ),
-      );
+        );
 
-      expect(scaleFactor, 1.5);
-      expect(isLarge, isTrue);
-    });
+        expect(scaleFactor, 1.5);
+        expect(isLarge, isTrue);
+      },
+    );
 
     testWidgets(
       'PrimaryButton expands smoothly at 2.0x text scale without clipping',
@@ -41,9 +41,7 @@ void main() {
           MaterialApp(
             theme: AppTheme.darkTheme,
             home: MediaQuery(
-              data: const MediaQueryData(
-                textScaler: TextScaler.linear(2.0),
-              ),
+              data: const MediaQueryData(textScaler: TextScaler.linear(2.0)),
               child: Scaffold(
                 body: Center(
                   child: PrimaryButton(
@@ -79,8 +77,10 @@ void main() {
               child: Scaffold(
                 body: AccessibleScrollableColumn(
                   children: [
-                    Text('FitKarma Daily Health Summary',
-                        style: AppTheme.darkTheme.textTheme.displayMedium),
+                    Text(
+                      'FitKarma Daily Health Summary',
+                      style: AppTheme.darkTheme.textTheme.displayMedium,
+                    ),
                     const SizedBox(height: AppSpacing.lg),
                     Text(
                       'Your heart rate variability indicates optimal parasympathetic recovery today. Keep up hydration during your fasting window.',
@@ -128,7 +128,10 @@ void main() {
 
         // Progressively scroll down ListView until the accessibility section is visible
         for (var i = 0; i < 8; i++) {
-          if (find.text('Accessibility & Status Badges').evaluate().isNotEmpty) {
+          if (find
+              .text('Accessibility & Status Badges')
+              .evaluate()
+              .isNotEmpty) {
             break;
           }
           await tester.drag(find.byType(ListView), const Offset(0, -600));

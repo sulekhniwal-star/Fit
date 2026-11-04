@@ -4,6 +4,42 @@ All notable changes, documentation audits, and architecture decisions for FitKar
 
 ---
 
+## [2026-11-04] — Shared UI States and Components (TASK 012)
+
+### 1. Reusable UI Primitives
+- Implemented comprehensive theme-aware and localization-ready UI primitives in `lib/shared/presentation/widgets/`:
+  - `AppScaffold` (`app_scaffold.dart`): Safe area management, background styling, top bar, bottom navigation shell, and integrated offline banner.
+  - `AppTopBar` (`app_top_bar.dart`): Top bar with back navigation, action icons, title/subtitle typography, and transparent/frosted background.
+  - `AppBottomNavShell` (`app_bottom_nav_shell.dart`): Accessible 5-slot navigation bar (Dashboard, Nutrition, Health, Family, Profile) with 48dp minimum touch target per tab and active state styling.
+  - `AppSectionHeader` (`app_section_header.dart`): High-contrast section header with leading icon, subtitle, and action button.
+  - `AppMetricCard` (`app_metric_card.dart`): Specialized Bento card for biometric metrics (Calories, Heart Rate, Glucose, Sleep, Steps) with progress bar, delta text, and status badge.
+  - `ActionButtons` (`app_action_buttons.dart`): `SecondaryButton`, `OutlineButton`, and `AppIconButton` with guaranteed 48dp touch target bounds.
+  - `AppSnackbar` (`app_snackbar.dart`): Floating, accessible snackbar system with success, info, warning, and error states.
+  - `AppSkeleton` (`app_skeleton.dart`): Pulse loading placeholders (`AppSkeleton`, `AppSkeletonCard`, `AppSkeletonText`) with automatic fallback to static placeholders when reduced motion is preferred.
+  - `AppOfflineIndicator` (`app_offline_indicator.dart`): `AppOfflineBanner` and `AppOfflineBadge` for offline-first notifications and pending sync counts.
+  - `AppConfirmationDialog` & `AppConsentDialog` (`app_dialogs.dart`): Modal confirmation dialogs for destructive actions and DPDP Act 2023 compliant data consent.
+  - `AppErrorPanel` (`app_error_panel.dart`): Inline error panel with FK-xxxx error taxonomy tags and retry actions.
+  - `widgets.dart`: Unified export barrel for all shared presentation components.
+
+### 2. Verification & Quality Gates
+- Added unit and widget tests (13 tests) in `test/shared/presentation/widgets/shared_widgets_test.dart` covering:
+  - Top bar title, subtitle, back navigation, and action buttons.
+  - Bottom navigation tab switching and 5-slot tab rendering.
+  - Scaffold offline banner display and retry actions.
+  - Metric card value display, progress indicator, delta badge, and tap handler.
+  - Secondary button, outline button, and 48dp icon button touch target bounds.
+  - Floating snackbar display.
+  - Loading skeleton mounting and reduced motion handling.
+  - Confirmation dialog and consent dialog user responses.
+  - Inline error panel with error code tag and retry callback.
+- `dart format .`: Formatted cleanly.
+- `flutter analyze`: 0 issues found.
+- `flutter test`: 147/147 tests passed (100% green).
+- `node scripts/doc_link_check.js`: 0 errors.
+- `node scripts/doc_lint.js`: 0 errors.
+
+---
+
 ## [2026-11-04] — Accessibility Foundation (TASK 011)
 
 ### 1. Accessibility Helpers & Primitives
