@@ -1,0 +1,11 @@
+{
+  "name": "fitkarma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FitKarma - India's Intelligent Health Operating System",
+  "scripts": {
+    "doc:check": "node scripts/doc_link_check.js",
+    "doc:lint": "node scripts/doc_lint.js",
+    "db:lint": "node scripts/db_migration_lint.js"
+  }
+}

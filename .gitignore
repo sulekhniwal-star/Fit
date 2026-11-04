@@ -80,6 +80,6 @@ ios/Runner/GoogleService-Info.plist
 android/app/google-services.json
 
 # Supabase local environment secrets
-supabase/.env
-supabase/.env.local
+supabase/.env*
+!supabase/.env*.example
 supabase/.temp/

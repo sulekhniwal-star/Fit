@@ -4,6 +4,45 @@ All notable changes, documentation audits, and architecture decisions for FitKar
 
 ---
 
+## [2026-11-04] — Supabase Project, Local Stack and Versioned Migrations (TASK 012A)
+
+### 1. Supabase Local Configuration & Workspace Foundation
+- Initialized greenfield Supabase workspace in `supabase/`:
+  - `config.toml`: Configured local ports (API `54321`, DB `54322`, Studio `54323`, Inbucket `54324`), Postgres 15, Auth settings with SMS OTP templates and deep link redirect URLs (`fitkarma://auth-callback`), and private storage.
+  - `migrations/`: Established versioned migration structure adhering strictly to `<YYYYMMDDHHMMSS>_<snake_case>.sql` timestamp format.
+  - `20261104000000_init_supabase_workspace.sql`: Initialized foundational extensions (`uuid-ossp`, `pgcrypto`) and universal `update_updated_at_column()` trigger helper. Product tables deferred to TASK 012B.
+  - `migrations/README.md`: Documented migration conventions, non-destructive rollout policies, and universal RLS requirements.
+
+### 2. Seed Data Convention & Production Guard
+- `supabase/seed.sql`: Root entrypoint enforcing strict production execution safety guard (`current_setting('app.environment') != 'production'`).
+- `supabase/seeds/README.md`: Codified synthetic test data convention (prefixed `TEST_` / `mock_`, fixed UUIDs, zero real PII).
+
+### 3. Multi-Environment Separation & Secret Isolation
+- Hardened `.gitignore` to reject all `supabase/.env*` secrets while permitting `.example` templates.
+- Created environment templates:
+  - `supabase/.env.local.example`: Local Docker stack configuration.
+  - `supabase/.env.staging.example`: Staging cloud project configuration.
+  - `supabase/.env.production.example`: Production vault-managed template with client secret isolation notice.
+- `supabase/environments/README.md`: Documented 4-tier environment matrix (Local, CI, Staging, Production) and client-side secret exclusion rules.
+
+### 4. Automated CI Migration Linter
+- Created `scripts/db_migration_lint.js` (DB-001):
+  - Validates `supabase/config.toml` presence and project ID.
+  - Enforces monotonic timestamp naming on migration files.
+  - Lints migration SQL content for anti-patterns (no unguarded `DROP TABLE`, no hardcoded secrets, no `DISABLE ROW LEVEL SECURITY`).
+  - Verifies production execution guard in `seed.sql`.
+- Added root `package.json` with scripts: `npm run db:lint`, `npm run doc:check`, and `npm run doc:lint`.
+
+### 5. Verification & Quality Gates
+- `npm run db:lint`: Passed with 0 errors and 0 warnings.
+- `npm run doc:check`: All 30 markdown docs and internal links resolved cleanly.
+- `npm run doc:lint`: 0 errors.
+- `flutter analyze`: 0 issues found.
+- `flutter test`: 147/147 tests passed (100% green).
+- Architectural Decision recorded in `Brain/decisions.md` (ADR-017).
+
+---
+
 ## [2026-11-04] — Shared UI States and Components (TASK 012)
 
 ### 1. Reusable UI Primitives
