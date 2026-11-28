@@ -4610,22 +4610,22 @@ Update the Status column as tasks finish (NOT STARTED / IN PROGRESS / COMPLETE /
 
 | ID | Title | Roadmap | Priority | Depends on | Status |
 |---|---|---|---|---|---|
-| 001 | Repository and Environment Audit | R1 | P0 | — | NOT STARTED |
-| 001A | Documentation Wiring and Doc-Lint Gate | R1 | P0 | 001 | NOT STARTED |
-| 002 | Bootstrap Flutter Application | R1 | P0 | 001 | NOT STARTED |
-| 003 | Establish Git Ignore, Environment, and Secret Boundaries | R1 | P0 | 002 | NOT STARTED |
-| 004 | Establish Project Folder Architecture | R1 | P0 | 002 | NOT STARTED |
-| 005 | Riverpod Application Architecture | R1 | P0 | 004 | NOT STARTED |
-| 006 | Navigation and Route Architecture | R1 | P0 | 005 | NOT STARTED |
-| 007 | Error and Result Primitives | R1 | P0 | 004 | NOT STARTED |
-| 008 | Logging and Observability Foundation | R1 | P0 | 007 | NOT STARTED |
-| 008A | Feature Flags and Backend-Configurable Remote Config | R1 | P0 | 005,008 | NOT STARTED |
-| 009 | FitKarma Design System | R1 | P0 | 005 | NOT STARTED |
-| 010 | Localization Foundation | R1 | P0 | 009 | NOT STARTED |
-| 011 | Accessibility Foundation | R1 | P0 | 009 | NOT STARTED |
-| 012 | Shared UI States and Components | R1 | P0 | 009,010,011 | NOT STARTED |
-| 012A | Supabase Project, Local Stack and Versioned Migrations | R1 | P0 | 003 | NOT STARTED |
-| 012B | Baseline Schema and Universal RLS | R1 | P0 | 012A | NOT STARTED |
+| 001 | Repository and Environment Audit | R1 | P0 | — | COMPLETE |
+| 001A | Documentation Wiring and Doc-Lint Gate | R1 | P0 | 001 | COMPLETE |
+| 002 | Bootstrap Flutter Application | R1 | P0 | 001 | COMPLETE |
+| 003 | Establish Git Ignore, Environment, and Secret Boundaries | R1 | P0 | 002 | COMPLETE |
+| 004 | Establish Project Folder Architecture | R1 | P0 | 002 | COMPLETE |
+| 005 | Riverpod Application Architecture | R1 | P0 | 004 | COMPLETE |
+| 006 | Navigation and Route Architecture | R1 | P0 | 005 | COMPLETE |
+| 007 | Error and Result Primitives | R1 | P0 | 004 | COMPLETE |
+| 008 | Logging and Observability Foundation | R1 | P0 | 007 | COMPLETE |
+| 008A | Feature Flags and Backend-Configurable Remote Config | R1 | P0 | 005,008 | COMPLETE |
+| 009 | FitKarma Design System | R1 | P0 | 005 | COMPLETE |
+| 010 | Localization Foundation | R1 | P0 | 009 | COMPLETE |
+| 011 | Accessibility Foundation | R1 | P0 | 009 | COMPLETE |
+| 012 | Shared UI States and Components | R1 | P0 | 009,010,011 | COMPLETE |
+| 012A | Supabase Project, Local Stack and Versioned Migrations | R1 | P0 | 003 | COMPLETE |
+| 012B | Baseline Schema and Universal RLS | R1 | P0 | 012A | COMPLETE |
 | 012C | Edge Function Scaffold and API Contract Baseline | R1 | P0 | 012A,012B | NOT STARTED |
 | 013 | Supabase Client Foundation | R1 | P0 | 003,005,012A | NOT STARTED |
 | 014 | Phone OTP Authentication | R1 | P0 | 013 | NOT STARTED |
