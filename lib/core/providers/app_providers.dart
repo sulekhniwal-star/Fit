@@ -15,6 +15,9 @@ import 'package:fitkarma/core/services/crash_reporter_contract.dart';
 import 'package:fitkarma/core/services/logging_service_contract.dart';
 import 'package:fitkarma/core/services/sentry_crash_reporter.dart';
 import 'package:fitkarma/core/services/sensitive_data_redactor.dart';
+import 'package:fitkarma/core/supabase/supabase_auth_gateway.dart';
+import 'package:fitkarma/core/supabase/supabase_config.dart';
+import 'package:fitkarma/core/supabase/supabase_service_boundary.dart';
 import 'package:fitkarma/core/sync/sync_engine_contract.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_riverpod/legacy.dart';
@@ -102,4 +105,33 @@ final syncEngineProvider = Provider<SyncEngineContract>((ref) {
   throw UnimplementedError(
     'syncEngineProvider must be overridden with synchronization implementation',
   );
+});
+
+/// Validated Supabase client environment configuration.
+final supabaseConfigProvider = Provider<SupabaseEnvironmentConfig>((ref) {
+  final config = ref.watch(appConfigProvider);
+  return SupabaseEnvironmentConfig.fromAppConfig(config);
+});
+
+/// Client-side Supabase authentication gateway.
+/// Defaults to [MockSupabaseAuthGateway] when running without production credentials.
+final supabaseAuthGatewayProvider = Provider<SupabaseAuthGateway>((ref) {
+  return MockSupabaseAuthGateway();
+});
+
+/// Typed client-side Supabase service boundary.
+/// Defaults to [MockSupabaseServiceBoundary] when running without production credentials.
+final supabaseServiceBoundaryProvider = Provider<SupabaseServiceBoundary>((
+  ref,
+) {
+  final auth = ref.watch(supabaseAuthGatewayProvider);
+  if (auth is MockSupabaseAuthGateway) {
+    return MockSupabaseServiceBoundary(authGateway: auth);
+  }
+  return MockSupabaseServiceBoundary();
+});
+
+/// Current authentication session snapshot.
+final authSessionProvider = Provider<AuthSessionSnapshot>((ref) {
+  return ref.watch(supabaseAuthGatewayProvider).currentSession;
 });

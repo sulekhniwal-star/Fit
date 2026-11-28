@@ -121,6 +121,8 @@ abstract class AppStrings {
   String get verifyOtp;
   String get enterOtp;
   String get resendOtp;
+  String get continueWithGoogle;
+  String get signInCancelled;
   String get welcomeTitle;
   String get welcomeSubtitle;
 
@@ -365,6 +367,12 @@ class EnglishStrings extends AppStrings {
   String get resendOtp => 'Resend OTP';
 
   @override
+  String get continueWithGoogle => 'Continue with Google';
+
+  @override
+  String get signInCancelled => 'Sign-in was cancelled.';
+
+  @override
   String get welcomeTitle => 'Welcome to FitKarma';
 
   @override
@@ -388,6 +396,12 @@ class EnglishStrings extends AppStrings {
 /// and deterministically falls back to English without missing string errors.
 class HindiStrings extends EnglishStrings {
   const HindiStrings();
+
+  @override
+  String get continueWithGoogle => 'Google से जारी रखें';
+
+  @override
+  String get signInCancelled => 'साइन-इन रद्द कर दिया गया।';
 
   @override
   String get save => 'Ã Â¤Â¸Ã Â¤Â¹Ã Â¥â€¡Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š';

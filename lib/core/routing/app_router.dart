@@ -14,6 +14,8 @@ final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>(
 GoRouter createRouter({
   required AuthNavNotifier authNotifier,
   String initialLocation = AppRoutes.onboarding,
+  WidgetBuilder? loginBuilder,
+  WidgetBuilder? otpBuilder,
 }) {
   return GoRouter(
     navigatorKey: rootNavigatorKey,
@@ -47,12 +49,15 @@ GoRouter createRouter({
       GoRoute(
         path: AppRoutes.login,
         name: 'login',
-        builder: (context, state) => const PlaceholderScreen(title: 'Login'),
+        builder: (context, state) =>
+            loginBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Login'),
       ),
       GoRoute(
         path: AppRoutes.otp,
         name: 'otp',
         builder: (context, state) =>
+            otpBuilder?.call(context) ??
             const PlaceholderScreen(title: 'Phone OTP'),
       ),
 
@@ -125,10 +130,22 @@ GoRouter createRouter({
   );
 }
 
+/// Overridable builder for the login screen (wired from app/features layer).
+final loginScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the OTP verification screen (wired from app/features layer).
+final otpScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
 /// Provider managing the active application GoRouter instance.
 final appRouterProvider = Provider<GoRouter>((ref) {
   final authNotifier = ref.watch(authNavNotifierProvider);
-  return createRouter(authNotifier: authNotifier);
+  final loginBuilder = ref.watch(loginScreenBuilderProvider);
+  final otpBuilder = ref.watch(otpScreenBuilderProvider);
+  return createRouter(
+    authNotifier: authNotifier,
+    loginBuilder: loginBuilder,
+    otpBuilder: otpBuilder,
+  );
 });
 
 /// Implementation of [AppRouterContract] using GoRouter.
