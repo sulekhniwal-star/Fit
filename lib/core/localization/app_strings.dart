@@ -382,7 +382,7 @@ class EnglishStrings extends AppStrings {
       'FitKarma provides lifestyle and wellness guidance, not medical diagnosis.';
 }
 
-/// Hindi (हिन्दी) UI strings catalog for FitKarma.
+/// Hindi (Ã Â¤Â¹Ã Â¤Â¿Ã Â¤Â¨Ã Â¥ÂÃ Â¤Â¦Ã Â¥â‚¬) UI strings catalog for FitKarma.
 ///
 /// Extends [EnglishStrings] directly so that any un-translated key automatically
 /// and deterministically falls back to English without missing string errors.
@@ -390,227 +390,227 @@ class HindiStrings extends EnglishStrings {
   const HindiStrings();
 
   @override
-  String get save => 'सहेजें';
+  String get save => 'Ã Â¤Â¸Ã Â¤Â¹Ã Â¥â€¡Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get cancel => 'रद्द करें';
+  String get cancel => 'Ã Â¤Â°Ã Â¤Â¦Ã Â¥ÂÃ Â¤Â¦ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get continueText => 'आगे बढ़ें';
+  String get continueText => 'Ã Â¤â€ Ã Â¤â€”Ã Â¥â€¡ Ã Â¤Â¬Ã Â¤Â¢Ã Â¤Â¼Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get retry => 'पुनः प्रयास करें';
+  String get retry => 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get tryAgain => 'पुनः प्रयास करें';
+  String get tryAgain => 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get delete => 'हटाएं';
+  String get delete => 'Ã Â¤Â¹Ã Â¤Å¸Ã Â¤Â¾Ã Â¤ÂÃ Â¤â€š';
 
   @override
-  String get done => 'पूर्ण';
+  String get done => 'Ã Â¤ÂªÃ Â¥â€šÃ Â¤Â°Ã Â¥ÂÃ Â¤Â£';
 
   @override
-  String get edit => 'संपादित करें';
+  String get edit => 'Ã Â¤Â¸Ã Â¤â€šÃ Â¤ÂªÃ Â¤Â¾Ã Â¤Â¦Ã Â¤Â¿Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get back => 'पीछे';
+  String get back => 'Ã Â¤ÂªÃ Â¥â‚¬Ã Â¤â€ºÃ Â¥â€¡';
 
   @override
-  String get next => 'आगे';
+  String get next => 'Ã Â¤â€ Ã Â¤â€”Ã Â¥â€¡';
 
   @override
-  String get close => 'बंद करें';
+  String get close => 'Ã Â¤Â¬Ã Â¤â€šÃ Â¤Â¦ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get confirm => 'पुष्टि करें';
+  String get confirm => 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â·Ã Â¥ÂÃ Â¤Å¸Ã Â¤Â¿ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get dismiss => 'खारिज करें';
+  String get dismiss => 'Ã Â¤â€“Ã Â¤Â¾Ã Â¤Â°Ã Â¤Â¿Ã Â¤Å“ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get apply => 'लागू करें';
+  String get apply => 'Ã Â¤Â²Ã Â¤Â¾Ã Â¤â€”Ã Â¥â€š Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get search => 'खोजें';
+  String get search => 'Ã Â¤â€“Ã Â¥â€¹Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get refresh => 'ताज़ा करें';
+  String get refresh => 'Ã Â¤Â¤Ã Â¤Â¾Ã Â¤Å“Ã Â¤Â¼Ã Â¤Â¾ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get appTitle => 'फिटकर्मा';
+  String get appTitle => 'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾';
 
   @override
-  String get dashboard => 'डैशबोर्ड';
+  String get dashboard => 'Ã Â¤Â¡Ã Â¥Ë†Ã Â¤Â¶Ã Â¤Â¬Ã Â¥â€¹Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¡';
 
   @override
-  String get nutrition => 'पोषण';
+  String get nutrition => 'Ã Â¤ÂªÃ Â¥â€¹Ã Â¤Â·Ã Â¤Â£';
 
   @override
-  String get healthTracking => 'स्वास्थ्य ट्रैकिंग';
+  String get healthTracking => 'Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¥ÂÃ Â¤Â¯ Ã Â¤Å¸Ã Â¥ÂÃ Â¤Â°Ã Â¥Ë†Ã Â¤â€¢Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€”';
 
   @override
-  String get family => 'परिवार';
+  String get family => 'Ã Â¤ÂªÃ Â¤Â°Ã Â¤Â¿Ã Â¤ÂµÃ Â¤Â¾Ã Â¤Â°';
 
   @override
-  String get dataVault => 'डेटा वॉल्ट';
+  String get dataVault => 'Ã Â¤Â¡Ã Â¥â€¡Ã Â¤Å¸Ã Â¤Â¾ Ã Â¤ÂµÃ Â¥â€°Ã Â¤Â²Ã Â¥ÂÃ Â¤Å¸';
 
   @override
-  String get profile => 'प्रोफ़ाइल';
+  String get profile => 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¥â€¹Ã Â¤Â«Ã Â¤Â¼Ã Â¤Â¾Ã Â¤â€¡Ã Â¤Â²';
 
   @override
-  String get settings => 'सेटिंग्स';
+  String get settings => 'Ã Â¤Â¸Ã Â¥â€¡Ã Â¤Å¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€”Ã Â¥ÂÃ Â¤Â¸';
 
   @override
-  String get greetingMorning => 'शुभ प्रभात';
+  String get greetingMorning => 'Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â­ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â­Ã Â¤Â¾Ã Â¤Â¤';
 
   @override
-  String get greetingAfternoon => 'शुभ दोपहर';
+  String get greetingAfternoon => 'Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â­ Ã Â¤Â¦Ã Â¥â€¹Ã Â¤ÂªÃ Â¤Â¹Ã Â¤Â°';
 
   @override
-  String get greetingEvening => 'शुभ संध्या';
+  String get greetingEvening => 'Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â­ Ã Â¤Â¸Ã Â¤â€šÃ Â¤Â§Ã Â¥ÂÃ Â¤Â¯Ã Â¤Â¾';
 
   @override
-  String get dailyScore => 'दैनिक स्कोर';
+  String get dailyScore => 'Ã Â¤Â¦Ã Â¥Ë†Ã Â¤Â¨Ã Â¤Â¿Ã Â¤â€¢ Ã Â¤Â¸Ã Â¥ÂÃ Â¤â€¢Ã Â¥â€¹Ã Â¤Â°';
 
   @override
-  String get streakCount => 'दिनों का सिलसिला';
+  String get streakCount => 'Ã Â¤Â¦Ã Â¤Â¿Ã Â¤Â¨Ã Â¥â€¹Ã Â¤â€š Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾';
 
   @override
-  String get healthStatus => 'स्वास्थ्य स्थिति';
+  String get healthStatus => 'Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¥ÂÃ Â¤Â¯ Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¤Â¿Ã Â¤Â¤Ã Â¤Â¿';
 
   @override
-  String get recentActivity => 'हाल की गतिविधि';
+  String get recentActivity => 'Ã Â¤Â¹Ã Â¤Â¾Ã Â¤Â² Ã Â¤â€¢Ã Â¥â‚¬ Ã Â¤â€”Ã Â¤Â¤Ã Â¤Â¿Ã Â¤ÂµÃ Â¤Â¿Ã Â¤Â§Ã Â¤Â¿';
 
   @override
-  String streakDays(int count) => '$count दिनों का सिलसिला';
+  String streakDays(int count) => '$count Ã Â¤Â¦Ã Â¤Â¿Ã Â¤Â¨Ã Â¥â€¹Ã Â¤â€š Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾';
 
   @override
-  String get logMeal => 'भोजन दर्ज करें';
+  String get logMeal => 'Ã Â¤Â­Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¨ Ã Â¤Â¦Ã Â¤Â°Ã Â¥ÂÃ Â¤Å“ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get fastingActive => 'उपवास सक्रिय';
+  String get fastingActive => 'Ã Â¤â€°Ã Â¤ÂªÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸ Ã Â¤Â¸Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¯';
 
   @override
-  String get calories => 'कैलोरी';
+  String get calories => 'Ã Â¤â€¢Ã Â¥Ë†Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â°Ã Â¥â‚¬';
 
   @override
-  String get macros => 'मैक्रोज़';
+  String get macros => 'Ã Â¤Â®Ã Â¥Ë†Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â°Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¼';
 
   @override
-  String get protein => 'प्रोटीन';
+  String get protein => 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¥â€¹Ã Â¤Å¸Ã Â¥â‚¬Ã Â¤Â¨';
 
   @override
-  String get carbs => 'कार्ब्स';
+  String get carbs => 'Ã Â¤â€¢Ã Â¤Â¾Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¬Ã Â¥ÂÃ Â¤Â¸';
 
   @override
-  String get fats => 'वसा';
+  String get fats => 'Ã Â¤ÂµÃ Â¤Â¸Ã Â¤Â¾';
 
   @override
-  String get waterIntake => 'पानी का सेवन';
+  String get waterIntake => 'Ã Â¤ÂªÃ Â¤Â¾Ã Â¤Â¨Ã Â¥â‚¬ Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¥â€¡Ã Â¤ÂµÃ Â¤Â¨';
 
   @override
-  String get breakfast => 'नाश्ता';
+  String get breakfast => 'Ã Â¤Â¨Ã Â¤Â¾Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â¤Ã Â¤Â¾';
 
   @override
-  String get lunch => 'दोपहर का भोजन';
+  String get lunch => 'Ã Â¤Â¦Ã Â¥â€¹Ã Â¤ÂªÃ Â¤Â¹Ã Â¤Â° Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â­Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¨';
 
   @override
-  String get dinner => 'रात का भोजन';
+  String get dinner => 'Ã Â¤Â°Ã Â¤Â¾Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â­Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¨';
 
   @override
-  String get snacks => 'हल्का नाश्ता';
+  String get snacks => 'Ã Â¤Â¹Ã Â¤Â²Ã Â¥ÂÃ Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¨Ã Â¤Â¾Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â¤Ã Â¤Â¾';
 
   @override
-  String caloriesValue(int amount) => '$amount किलोकैलोरी';
+  String caloriesValue(int amount) => '$amount Ã Â¤â€¢Ã Â¤Â¿Ã Â¤Â²Ã Â¥â€¹Ã Â¤â€¢Ã Â¥Ë†Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â°Ã Â¥â‚¬';
 
   @override
-  String waterGlasses(int count) => '$count गिलास';
+  String waterGlasses(int count) => '$count Ã Â¤â€”Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾Ã Â¤Â¸';
 
   @override
-  String get steps => 'कदम';
+  String get steps => 'Ã Â¤â€¢Ã Â¤Â¦Ã Â¤Â®';
 
   @override
-  String get heartRate => 'हृदय गति';
+  String get heartRate => 'Ã Â¤Â¹Ã Â¥Æ’Ã Â¤Â¦Ã Â¤Â¯ Ã Â¤â€”Ã Â¤Â¤Ã Â¤Â¿';
 
   @override
-  String get sleep => 'नींद';
+  String get sleep => 'Ã Â¤Â¨Ã Â¥â‚¬Ã Â¤â€šÃ Â¤Â¦';
 
   @override
-  String get bloodGlucose => 'रक्त शर्करा';
+  String get bloodGlucose => 'Ã Â¤Â°Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â¤ Ã Â¤Â¶Ã Â¤Â°Ã Â¥ÂÃ Â¤â€¢Ã Â¤Â°Ã Â¤Â¾';
 
   @override
-  String get bloodPressure => 'रक्तचाप';
+  String get bloodPressure => 'Ã Â¤Â°Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â¤Ã Â¤Å¡Ã Â¤Â¾Ã Â¤Âª';
 
   @override
-  String get hba1c => 'एचबीए1सी';
+  String get hba1c => 'Ã Â¤ÂÃ Â¤Å¡Ã Â¤Â¬Ã Â¥â‚¬Ã Â¤Â1Ã Â¤Â¸Ã Â¥â‚¬';
 
   @override
-  String get weight => 'वजन';
+  String get weight => 'Ã Â¤ÂµÃ Â¤Å“Ã Â¤Â¨';
 
   @override
-  String stepsValue(int count) => '$count कदम';
+  String stepsValue(int count) => '$count Ã Â¤â€¢Ã Â¤Â¦Ã Â¤Â®';
 
   @override
-  String get loading => 'लोड हो रहा है...';
+  String get loading => 'Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â¡ Ã Â¤Â¹Ã Â¥â€¹ Ã Â¤Â°Ã Â¤Â¹Ã Â¤Â¾ Ã Â¤Â¹Ã Â¥Ë†...';
 
   @override
-  String get errorTitle => 'कुछ गड़बड़ हुई';
+  String get errorTitle => 'Ã Â¤â€¢Ã Â¥ÂÃ Â¤â€º Ã Â¤â€”Ã Â¤Â¡Ã Â¤Â¼Ã Â¤Â¬Ã Â¤Â¡Ã Â¤Â¼ Ã Â¤Â¹Ã Â¥ÂÃ Â¤Ë†';
 
   @override
-  String get errorMessage => 'एक अनपेक्षित त्रुटि हुई। कृपया पुनः प्रयास करें।';
+  String get errorMessage => 'Ã Â¤ÂÃ Â¤â€¢ Ã Â¤â€¦Ã Â¤Â¨Ã Â¤ÂªÃ Â¥â€¡Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â·Ã Â¤Â¿Ã Â¤Â¤ Ã Â¤Â¤Ã Â¥ÂÃ Â¤Â°Ã Â¥ÂÃ Â¤Å¸Ã Â¤Â¿ Ã Â¤Â¹Ã Â¥ÂÃ Â¤Ë†Ã Â¥Â¤ Ã Â¤â€¢Ã Â¥Æ’Ã Â¤ÂªÃ Â¤Â¯Ã Â¤Â¾ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€šÃ Â¥Â¤';
 
   @override
-  String get emptyTitle => 'कोई जानकारी नहीं मिली';
+  String get emptyTitle => 'Ã Â¤â€¢Ã Â¥â€¹Ã Â¤Ë† Ã Â¤Å“Ã Â¤Â¾Ã Â¤Â¨Ã Â¤â€¢Ã Â¤Â¾Ã Â¤Â°Ã Â¥â‚¬ Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â®Ã Â¤Â¿Ã Â¤Â²Ã Â¥â‚¬';
 
   @override
-  String get emptyMessage => 'अभी प्रदर्शित करने के लिए कुछ नहीं है।';
+  String get emptyMessage => 'Ã Â¤â€¦Ã Â¤Â­Ã Â¥â‚¬ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¦Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¶Ã Â¤Â¿Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â°Ã Â¤Â¨Ã Â¥â€¡ Ã Â¤â€¢Ã Â¥â€¡ Ã Â¤Â²Ã Â¤Â¿Ã Â¤Â Ã Â¤â€¢Ã Â¥ÂÃ Â¤â€º Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â¹Ã Â¥Ë†Ã Â¥Â¤';
 
   @override
-  String get offlineMode => 'ऑफ़लाइन मोड';
+  String get offlineMode => 'Ã Â¤â€˜Ã Â¤Â«Ã Â¤Â¼Ã Â¤Â²Ã Â¤Â¾Ã Â¤â€¡Ã Â¤Â¨ Ã Â¤Â®Ã Â¥â€¹Ã Â¤Â¡';
 
   @override
-  String get syncPending => 'सिंक होना बाकी है';
+  String get syncPending => 'Ã Â¤Â¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€¢ Ã Â¤Â¹Ã Â¥â€¹Ã Â¤Â¨Ã Â¤Â¾ Ã Â¤Â¬Ã Â¤Â¾Ã Â¤â€¢Ã Â¥â‚¬ Ã Â¤Â¹Ã Â¥Ë†';
 
   @override
-  String get syncSuccess => 'सफलतापूर्वक सिंक हुआ';
+  String get syncSuccess => 'Ã Â¤Â¸Ã Â¤Â«Ã Â¤Â²Ã Â¤Â¤Ã Â¤Â¾Ã Â¤ÂªÃ Â¥â€šÃ Â¤Â°Ã Â¥ÂÃ Â¤ÂµÃ Â¤â€¢ Ã Â¤Â¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€¢ Ã Â¤Â¹Ã Â¥ÂÃ Â¤â€ ';
 
   @override
-  String get noInternet => 'इंटरनेट कनेक्शन नहीं है';
+  String get noInternet => 'Ã Â¤â€¡Ã Â¤â€šÃ Â¤Å¸Ã Â¤Â°Ã Â¤Â¨Ã Â¥â€¡Ã Â¤Å¸ Ã Â¤â€¢Ã Â¤Â¨Ã Â¥â€¡Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â¶Ã Â¤Â¨ Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â¹Ã Â¥Ë†';
 
   @override
-  String get login => 'लॉग इन करें';
+  String get login => 'Ã Â¤Â²Ã Â¥â€°Ã Â¤â€” Ã Â¤â€¡Ã Â¤Â¨ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get logout => 'लॉग आउट करें';
+  String get logout => 'Ã Â¤Â²Ã Â¥â€°Ã Â¤â€” Ã Â¤â€ Ã Â¤â€°Ã Â¤Å¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get phoneNumber => 'फ़ोन नंबर';
+  String get phoneNumber => 'Ã Â¤Â«Ã Â¤Â¼Ã Â¥â€¹Ã Â¤Â¨ Ã Â¤Â¨Ã Â¤â€šÃ Â¤Â¬Ã Â¤Â°';
 
   @override
-  String get verifyOtp => 'ओटीपी सत्यापित करें';
+  String get verifyOtp => 'Ã Â¤â€œÃ Â¤Å¸Ã Â¥â‚¬Ã Â¤ÂªÃ Â¥â‚¬ Ã Â¤Â¸Ã Â¤Â¤Ã Â¥ÂÃ Â¤Â¯Ã Â¤Â¾Ã Â¤ÂªÃ Â¤Â¿Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get enterOtp => 'ओटीपी दर्ज करें';
+  String get enterOtp => 'Ã Â¤â€œÃ Â¤Å¸Ã Â¥â‚¬Ã Â¤ÂªÃ Â¥â‚¬ Ã Â¤Â¦Ã Â¤Â°Ã Â¥ÂÃ Â¤Å“ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get resendOtp => 'ओटीपी पुनः भेजें';
+  String get resendOtp => 'Ã Â¤â€œÃ Â¤Å¸Ã Â¥â‚¬Ã Â¤ÂªÃ Â¥â‚¬ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤Â­Ã Â¥â€¡Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š';
 
   @override
-  String get welcomeTitle => 'फिटकर्मा में आपका स्वागत है';
+  String get welcomeTitle => 'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾ Ã Â¤Â®Ã Â¥â€¡Ã Â¤â€š Ã Â¤â€ Ã Â¤ÂªÃ Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤â€”Ã Â¤Â¤ Ã Â¤Â¹Ã Â¥Ë†';
 
   @override
   String get welcomeSubtitle =>
-      'आपका समग्र, भारत-प्रथम बुद्धिमान स्वास्थ्य ऑपरेटिंग सिस्टम।';
+      'Ã Â¤â€ Ã Â¤ÂªÃ Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¤Â®Ã Â¤â€”Ã Â¥ÂÃ Â¤Â°, Ã Â¤Â­Ã Â¤Â¾Ã Â¤Â°Ã Â¤Â¤-Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¥Ã Â¤Â® Ã Â¤Â¬Ã Â¥ÂÃ Â¤Â¦Ã Â¥ÂÃ Â¤Â§Ã Â¤Â¿Ã Â¤Â®Ã Â¤Â¾Ã Â¤Â¨ Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¥ÂÃ Â¤Â¯ Ã Â¤â€˜Ã Â¤ÂªÃ Â¤Â°Ã Â¥â€¡Ã Â¤Å¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€” Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â¸Ã Â¥ÂÃ Â¤Å¸Ã Â¤Â®Ã Â¥Â¤';
 
   @override
-  String get aiCoach => 'फिटकर्मा एआई कोच';
+  String get aiCoach => 'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾ Ã Â¤ÂÃ Â¤â€ Ã Â¤Ë† Ã Â¤â€¢Ã Â¥â€¹Ã Â¤Å¡';
 
   @override
   String get aiCoachHint =>
-      'भोजन, व्यायाम या स्वास्थ्य आंकड़ों के बारे में पूछें...';
+      'Ã Â¤Â­Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¨, Ã Â¤ÂµÃ Â¥ÂÃ Â¤Â¯Ã Â¤Â¾Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â® Ã Â¤Â¯Ã Â¤Â¾ Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¥ÂÃ Â¤Â¯ Ã Â¤â€ Ã Â¤â€šÃ Â¤â€¢Ã Â¤Â¡Ã Â¤Â¼Ã Â¥â€¹Ã Â¤â€š Ã Â¤â€¢Ã Â¥â€¡ Ã Â¤Â¬Ã Â¤Â¾Ã Â¤Â°Ã Â¥â€¡ Ã Â¤Â®Ã Â¥â€¡Ã Â¤â€š Ã Â¤ÂªÃ Â¥â€šÃ Â¤â€ºÃ Â¥â€¡Ã Â¤â€š...';
 
   @override
   String get aiDisclaimer =>
-      'फिटकर्मा जीवनशैली और कल्याण मार्गदर्शन प्रदान करता है, चिकित्सीय निदान नहीं।';
+      'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾ Ã Â¤Å“Ã Â¥â‚¬Ã Â¤ÂµÃ Â¤Â¨Ã Â¤Â¶Ã Â¥Ë†Ã Â¤Â²Ã Â¥â‚¬ Ã Â¤â€Ã Â¤Â° Ã Â¤â€¢Ã Â¤Â²Ã Â¥ÂÃ Â¤Â¯Ã Â¤Â¾Ã Â¤Â£ Ã Â¤Â®Ã Â¤Â¾Ã Â¤Â°Ã Â¥ÂÃ Â¤â€”Ã Â¤Â¦Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¶Ã Â¤Â¨ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¦Ã Â¤Â¾Ã Â¤Â¨ Ã Â¤â€¢Ã Â¤Â°Ã Â¤Â¤Ã Â¤Â¾ Ã Â¤Â¹Ã Â¥Ë†, Ã Â¤Å¡Ã Â¤Â¿Ã Â¤â€¢Ã Â¤Â¿Ã Â¤Â¤Ã Â¥ÂÃ Â¤Â¸Ã Â¥â‚¬Ã Â¤Â¯ Ã Â¤Â¨Ã Â¤Â¿Ã Â¤Â¦Ã Â¤Â¾Ã Â¤Â¨ Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€šÃ Â¥Â¤';
 }

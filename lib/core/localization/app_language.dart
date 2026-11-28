@@ -4,7 +4,7 @@ import 'package:material_ui/material_ui.dart';
 
 /// Supported and prepared regional languages for FitKarma.
 ///
-/// Phase 1 MVP active languages are English (`en`) and Hindi (`hi`, हिन्दी).
+/// Phase 1 MVP active languages are English (`en`) and Hindi (`hi`, Ã Â¤Â¹Ã Â¤Â¿Ã Â¤Â¨Ã Â¥ÂÃ Â¤Â¦Ã Â¥â‚¬).
 /// Prepared expansion languages include Tamil (`ta`), Telugu (`te`),
 /// Gujarati (`gu`), Bengali (`bn`), Marathi (`mr`), and Punjabi (`pa`).
 enum AppLanguage {
@@ -17,43 +17,43 @@ enum AppLanguage {
   hindi(
     code: 'hi',
     englishName: 'Hindi',
-    nativeName: 'हिन्दी',
+    nativeName: 'Ã Â¤Â¹Ã Â¤Â¿Ã Â¤Â¨Ã Â¥ÂÃ Â¤Â¦Ã Â¥â‚¬',
     isSupported: true,
   ),
   tamil(
     code: 'ta',
     englishName: 'Tamil',
-    nativeName: 'தமிழ்',
+    nativeName: 'Ã Â®Â¤Ã Â®Â®Ã Â®Â¿Ã Â®Â´Ã Â¯Â',
     isSupported: false,
   ),
   telugu(
     code: 'te',
     englishName: 'Telugu',
-    nativeName: 'తెలుగు',
+    nativeName: 'Ã Â°Â¤Ã Â±â€ Ã Â°Â²Ã Â±ÂÃ Â°â€”Ã Â±Â',
     isSupported: false,
   ),
   gujarati(
     code: 'gu',
     englishName: 'Gujarati',
-    nativeName: 'ગુજરાતી',
+    nativeName: 'Ã Âªâ€”Ã Â«ÂÃ ÂªÅ“Ã ÂªÂ°Ã ÂªÂ¾Ã ÂªÂ¤Ã Â«â‚¬',
     isSupported: false,
   ),
   bengali(
     code: 'bn',
     englishName: 'Bengali',
-    nativeName: 'বাংলা',
+    nativeName: 'Ã Â¦Â¬Ã Â¦Â¾Ã Â¦â€šÃ Â¦Â²Ã Â¦Â¾',
     isSupported: false,
   ),
   marathi(
     code: 'mr',
     englishName: 'Marathi',
-    nativeName: 'मराठी',
+    nativeName: 'Ã Â¤Â®Ã Â¤Â°Ã Â¤Â¾Ã Â¤Â Ã Â¥â‚¬',
     isSupported: false,
   ),
   punjabi(
     code: 'pa',
     englishName: 'Punjabi',
-    nativeName: 'ਪੰਜਾਬੀ',
+    nativeName: 'Ã Â¨ÂªÃ Â©Â°Ã Â¨Å“Ã Â¨Â¾Ã Â¨Â¬Ã Â©â‚¬',
     isSupported: false,
   );
 

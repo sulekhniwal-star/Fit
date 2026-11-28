@@ -1,13 +1,12 @@
-import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
 import 'package:fitkarma/shared/presentation/theme/app_theme.dart';
 import 'package:fitkarma/shared/presentation/widgets/widgets.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
 
 Widget _wrapTestWidget(Widget child, {Locale locale = const Locale('en')}) {
   return MaterialApp(
@@ -37,7 +36,7 @@ void main() {
           Scaffold(
             appBar: AppTopBar(
               title: 'Nutrition Tracker',
-              subtitle: 'Today • 16:8 Fasting Active',
+              subtitle: 'Today Ã¢â‚¬Â¢ 16:8 Fasting Active',
               showBackButton: true,
               onBack: () => backTapped = true,
               actions: [
@@ -53,7 +52,7 @@ void main() {
       );
 
       expect(find.text('Nutrition Tracker'), findsOneWidget);
-      expect(find.text('Today • 16:8 Fasting Active'), findsOneWidget);
+      expect(find.text('Today Ã¢â‚¬Â¢ 16:8 Fasting Active'), findsOneWidget);
       expect(find.byIcon(Icons.arrow_back_ios_new_rounded), findsOneWidget);
       expect(find.byIcon(Icons.settings), findsOneWidget);
 
@@ -123,7 +122,7 @@ void main() {
         expect(find.text('Main Content Area'), findsOneWidget);
         expect(find.byType(AppOfflineBanner), findsOneWidget);
         expect(
-          find.text('Offline Mode • Changes pending sync (3)'),
+          find.text('Offline Mode Ã¢â‚¬Â¢ Changes pending sync (3)'),
           findsOneWidget,
         );
 

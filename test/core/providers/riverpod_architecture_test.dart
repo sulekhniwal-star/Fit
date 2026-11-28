@@ -7,6 +7,7 @@ import 'package:fitkarma/core/services/diagnostic_event.dart';
 import 'package:fitkarma/core/services/logging_service_contract.dart';
 import 'package:fitkarma/core/sync/sync_engine_contract.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/misc.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class MockLoggingService implements LoggingServiceContract {
@@ -79,7 +80,16 @@ void main() {
       final container = ProviderContainer();
       addTearDown(container.dispose);
 
-      expect(() => container.read(appConfigProvider), throwsUnimplementedError);
+      expect(
+        () => container.read(appConfigProvider),
+        throwsA(
+          isA<ProviderException>().having(
+            (e) => e.exception,
+            'exception',
+            isA<UnimplementedError>(),
+          ),
+        ),
+      );
     });
 
     test(
@@ -90,11 +100,23 @@ void main() {
 
         expect(
           () => container.read(localDatabaseProvider),
-          throwsUnimplementedError,
+          throwsA(
+            isA<ProviderException>().having(
+              (e) => e.exception,
+              'exception',
+              isA<UnimplementedError>(),
+            ),
+          ),
         );
         expect(
           () => container.read(syncEngineProvider),
-          throwsUnimplementedError,
+          throwsA(
+            isA<ProviderException>().having(
+              (e) => e.exception,
+              'exception',
+              isA<UnimplementedError>(),
+            ),
+          ),
         );
       },
     );

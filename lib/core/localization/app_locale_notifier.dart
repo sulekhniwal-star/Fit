@@ -3,7 +3,7 @@ library;
 import 'package:fitkarma/core/localization/ai_phrasing_config.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 
 /// StateNotifier managing the active application locale and language in-memory.
 ///

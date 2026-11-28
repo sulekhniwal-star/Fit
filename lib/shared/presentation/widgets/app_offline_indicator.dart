@@ -31,7 +31,7 @@ class AppOfflineBanner extends StatelessWidget {
       message = customMessage!;
     } else if (isOffline) {
       message = pendingSyncCount != null && pendingSyncCount! > 0
-          ? '${strings.offlineMode} • ${strings.syncPending} ($pendingSyncCount)'
+          ? '${strings.offlineMode} Ã¢â‚¬Â¢ ${strings.syncPending} ($pendingSyncCount)'
           : strings.offlineMode;
     } else {
       message = '${strings.syncPending} ($pendingSyncCount)';

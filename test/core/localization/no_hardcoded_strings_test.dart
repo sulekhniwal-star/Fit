@@ -1,13 +1,12 @@
 import 'dart:io';
 
-import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/shared/presentation/widgets/app_state_views.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('No Hardcoded Strings in Reusable UI Widgets', () {
@@ -25,12 +24,14 @@ void main() {
               GlobalCupertinoLocalizations.delegate,
             ],
             home: Scaffold(
-              body: Column(
-                children: [
-                  const AppEmptyState(),
-                  const AppLoadingView(),
+              body: SingleChildScrollView(
+                child: Column(
+                  children: [
+                    const AppEmptyState(),
+                    const AppLoadingView(),
                   AppErrorView(message: 'Network timeout', onRetry: () {}),
-                ],
+                  ],
+                ),
               ),
             ),
           ),
@@ -60,12 +61,14 @@ void main() {
               GlobalCupertinoLocalizations.delegate,
             ],
             home: Scaffold(
-              body: Column(
-                children: [
-                  const AppEmptyState(),
-                  const AppLoadingView(),
-                  AppErrorView(message: 'नेटवर्क समस्या', onRetry: () {}),
-                ],
+              body: SingleChildScrollView(
+                child: Column(
+                  children: [
+                    const AppEmptyState(),
+                    const AppLoadingView(),
+                  AppErrorView(message: 'Ã Â¤Â¨Ã Â¥â€¡Ã Â¤Å¸Ã Â¤ÂµÃ Â¤Â°Ã Â¥ÂÃ Â¤â€¢ Ã Â¤Â¸Ã Â¤Â®Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¯Ã Â¤Â¾', onRetry: () {}),
+                  ],
+                ),
               ),
             ),
           ),
@@ -73,14 +76,14 @@ void main() {
         await tester.pump();
 
         // Hindi defaults dynamically resolved from AppStrings without hardcoded fallback
-        expect(find.text('कोई जानकारी नहीं मिली'), findsOneWidget);
+        expect(find.text('Ã Â¤â€¢Ã Â¥â€¹Ã Â¤Ë† Ã Â¤Å“Ã Â¤Â¾Ã Â¤Â¨Ã Â¤â€¢Ã Â¤Â¾Ã Â¤Â°Ã Â¥â‚¬ Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â®Ã Â¤Â¿Ã Â¤Â²Ã Â¥â‚¬'), findsOneWidget);
         expect(
-          find.text('अभी प्रदर्शित करने के लिए कुछ नहीं है।'),
+          find.text('Ã Â¤â€¦Ã Â¤Â­Ã Â¥â‚¬ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¦Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¶Ã Â¤Â¿Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â°Ã Â¤Â¨Ã Â¥â€¡ Ã Â¤â€¢Ã Â¥â€¡ Ã Â¤Â²Ã Â¤Â¿Ã Â¤Â Ã Â¤â€¢Ã Â¥ÂÃ Â¤â€º Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â¹Ã Â¥Ë†Ã Â¥Â¤'),
           findsOneWidget,
         );
-        expect(find.text('लोड हो रहा है...'), findsOneWidget);
-        expect(find.text('कुछ गड़बड़ हुई'), findsOneWidget);
-        expect(find.text('पुनः प्रयास करें'), findsOneWidget);
+        expect(find.text('Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â¡ Ã Â¤Â¹Ã Â¥â€¹ Ã Â¤Â°Ã Â¤Â¹Ã Â¤Â¾ Ã Â¤Â¹Ã Â¥Ë†...'), findsOneWidget);
+        expect(find.text('Ã Â¤â€¢Ã Â¥ÂÃ Â¤â€º Ã Â¤â€”Ã Â¤Â¡Ã Â¤Â¼Ã Â¤Â¬Ã Â¤Â¡Ã Â¤Â¼ Ã Â¤Â¹Ã Â¥ÂÃ Â¤Ë†'), findsOneWidget);
+        expect(find.text('Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š'), findsOneWidget);
       },
     );
 

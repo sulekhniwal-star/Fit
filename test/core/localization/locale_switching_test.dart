@@ -1,14 +1,13 @@
-import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:fitkarma/core/localization/ai_phrasing_config.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:fitkarma/core/localization/app_locale_notifier.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/core/providers/app_providers.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('AppLocaleNotifier & State Unit Tests', () {
@@ -101,7 +100,7 @@ void main() {
         expect(container.read(appLanguageProvider), AppLanguage.hindi);
         expect(container.read(appLocaleProvider), const Locale('hi'));
         expect(container.read(appStringsProvider), isA<HindiStrings>());
-        expect(container.read(appStringsProvider).dashboard, 'डैशबोर्ड');
+        expect(container.read(appStringsProvider).dashboard, 'Ã Â¤Â¡Ã Â¥Ë†Ã Â¤Â¶Ã Â¤Â¬Ã Â¥â€¹Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¡');
       },
     );
   });
@@ -160,13 +159,13 @@ void main() {
         await tester.pumpAndSettle();
 
         // 3. Immediate Hindi assertions in-memory without restart
-        expect(find.text('फिटकर्मा'), findsOneWidget);
-        expect(find.text('Active Tab: डैशबोर्ड'), findsOneWidget);
-        expect(find.text('Score: दैनिक स्कोर'), findsOneWidget);
-        expect(find.text('सहेजें'), findsOneWidget);
+        expect(find.text('Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾'), findsOneWidget);
+        expect(find.text('Active Tab: Ã Â¤Â¡Ã Â¥Ë†Ã Â¤Â¶Ã Â¤Â¬Ã Â¥â€¹Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¡'), findsOneWidget);
+        expect(find.text('Score: Ã Â¤Â¦Ã Â¥Ë†Ã Â¤Â¨Ã Â¤Â¿Ã Â¤â€¢ Ã Â¤Â¸Ã Â¥ÂÃ Â¤â€¢Ã Â¥â€¹Ã Â¤Â°'), findsOneWidget);
+        expect(find.text('Ã Â¤Â¸Ã Â¤Â¹Ã Â¥â€¡Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š'), findsOneWidget);
 
         // 4. Tap again to toggle back to English
-        await tester.tap(find.text('सहेजें'));
+        await tester.tap(find.text('Ã Â¤Â¸Ã Â¤Â¹Ã Â¥â€¡Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š'));
         await tester.pumpAndSettle();
 
         expect(find.text('FitKarma'), findsOneWidget);

@@ -8,7 +8,7 @@ class _TestPartialRegionalStrings extends EnglishStrings {
   const _TestPartialRegionalStrings();
 
   @override
-  String get dashboard => 'रीजनल डैशबोर्ड';
+  String get dashboard => 'Ã Â¤Â°Ã Â¥â‚¬Ã Â¤Å“Ã Â¤Â¨Ã Â¤Â² Ã Â¤Â¡Ã Â¥Ë†Ã Â¤Â¶Ã Â¤Â¬Ã Â¥â€¹Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¡';
   // All other strings omitted to test fallback to English
 }
 
@@ -114,90 +114,90 @@ void main() {
       const hi = HindiStrings();
 
       // Buttons & Actions
-      expect(hi.save, 'सहेजें');
-      expect(hi.cancel, 'रद्द करें');
-      expect(hi.continueText, 'आगे बढ़ें');
-      expect(hi.retry, 'पुनः प्रयास करें');
-      expect(hi.tryAgain, 'पुनः प्रयास करें');
-      expect(hi.delete, 'हटाएं');
-      expect(hi.done, 'पूर्ण');
-      expect(hi.edit, 'संपादित करें');
-      expect(hi.back, 'पीछे');
-      expect(hi.next, 'आगे');
-      expect(hi.close, 'बंद करें');
-      expect(hi.confirm, 'पुष्टि करें');
-      expect(hi.dismiss, 'खारिज करें');
-      expect(hi.apply, 'लागू करें');
-      expect(hi.search, 'खोजें');
-      expect(hi.refresh, 'ताज़ा करें');
+      expect(hi.save, 'Ã Â¤Â¸Ã Â¤Â¹Ã Â¥â€¡Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.cancel, 'Ã Â¤Â°Ã Â¤Â¦Ã Â¥ÂÃ Â¤Â¦ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.continueText, 'Ã Â¤â€ Ã Â¤â€”Ã Â¥â€¡ Ã Â¤Â¬Ã Â¤Â¢Ã Â¤Â¼Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.retry, 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.tryAgain, 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â¨Ã Â¤Æ’ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â¯Ã Â¤Â¾Ã Â¤Â¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.delete, 'Ã Â¤Â¹Ã Â¤Å¸Ã Â¤Â¾Ã Â¤ÂÃ Â¤â€š');
+      expect(hi.done, 'Ã Â¤ÂªÃ Â¥â€šÃ Â¤Â°Ã Â¥ÂÃ Â¤Â£');
+      expect(hi.edit, 'Ã Â¤Â¸Ã Â¤â€šÃ Â¤ÂªÃ Â¤Â¾Ã Â¤Â¦Ã Â¤Â¿Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.back, 'Ã Â¤ÂªÃ Â¥â‚¬Ã Â¤â€ºÃ Â¥â€¡');
+      expect(hi.next, 'Ã Â¤â€ Ã Â¤â€”Ã Â¥â€¡');
+      expect(hi.close, 'Ã Â¤Â¬Ã Â¤â€šÃ Â¤Â¦ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.confirm, 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â·Ã Â¥ÂÃ Â¤Å¸Ã Â¤Â¿ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.dismiss, 'Ã Â¤â€“Ã Â¤Â¾Ã Â¤Â°Ã Â¤Â¿Ã Â¤Å“ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.apply, 'Ã Â¤Â²Ã Â¤Â¾Ã Â¤â€”Ã Â¥â€š Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.search, 'Ã Â¤â€“Ã Â¥â€¹Ã Â¤Å“Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.refresh, 'Ã Â¤Â¤Ã Â¤Â¾Ã Â¤Å“Ã Â¤Â¼Ã Â¤Â¾ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
 
       // Navigation & Core Modules
-      expect(hi.appTitle, 'फिटकर्मा');
-      expect(hi.dashboard, 'डैशबोर्ड');
-      expect(hi.nutrition, 'पोषण');
-      expect(hi.healthTracking, 'स्वास्थ्य ट्रैकिंग');
-      expect(hi.family, 'परिवार');
-      expect(hi.dataVault, 'डेटा वॉल्ट');
-      expect(hi.profile, 'प्रोफ़ाइल');
-      expect(hi.settings, 'सेटिंग्स');
+      expect(hi.appTitle, 'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾');
+      expect(hi.dashboard, 'Ã Â¤Â¡Ã Â¥Ë†Ã Â¤Â¶Ã Â¤Â¬Ã Â¥â€¹Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¡');
+      expect(hi.nutrition, 'Ã Â¤ÂªÃ Â¥â€¹Ã Â¤Â·Ã Â¤Â£');
+      expect(hi.healthTracking, 'Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¥ÂÃ Â¤Â¯ Ã Â¤Å¸Ã Â¥ÂÃ Â¤Â°Ã Â¥Ë†Ã Â¤â€¢Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€”');
+      expect(hi.family, 'Ã Â¤ÂªÃ Â¤Â°Ã Â¤Â¿Ã Â¤ÂµÃ Â¤Â¾Ã Â¤Â°');
+      expect(hi.dataVault, 'Ã Â¤Â¡Ã Â¥â€¡Ã Â¤Å¸Ã Â¤Â¾ Ã Â¤ÂµÃ Â¥â€°Ã Â¤Â²Ã Â¥ÂÃ Â¤Å¸');
+      expect(hi.profile, 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¥â€¹Ã Â¤Â«Ã Â¤Â¼Ã Â¤Â¾Ã Â¤â€¡Ã Â¤Â²');
+      expect(hi.settings, 'Ã Â¤Â¸Ã Â¥â€¡Ã Â¤Å¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€”Ã Â¥ÂÃ Â¤Â¸');
 
       // Greetings & Dashboard
-      expect(hi.greetingMorning, 'शुभ प्रभात');
-      expect(hi.greetingAfternoon, 'शुभ दोपहर');
-      expect(hi.greetingEvening, 'शुभ संध्या');
-      expect(hi.dailyScore, 'दैनिक स्कोर');
-      expect(hi.streakCount, 'दिनों का सिलसिला');
-      expect(hi.healthStatus, 'स्वास्थ्य स्थिति');
-      expect(hi.recentActivity, 'हाल की गतिविधि');
-      expect(hi.streakDays(5), '5 दिनों का सिलसिला');
+      expect(hi.greetingMorning, 'Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â­ Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¤Â­Ã Â¤Â¾Ã Â¤Â¤');
+      expect(hi.greetingAfternoon, 'Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â­ Ã Â¤Â¦Ã Â¥â€¹Ã Â¤ÂªÃ Â¤Â¹Ã Â¤Â°');
+      expect(hi.greetingEvening, 'Ã Â¤Â¶Ã Â¥ÂÃ Â¤Â­ Ã Â¤Â¸Ã Â¤â€šÃ Â¤Â§Ã Â¥ÂÃ Â¤Â¯Ã Â¤Â¾');
+      expect(hi.dailyScore, 'Ã Â¤Â¦Ã Â¥Ë†Ã Â¤Â¨Ã Â¤Â¿Ã Â¤â€¢ Ã Â¤Â¸Ã Â¥ÂÃ Â¤â€¢Ã Â¥â€¹Ã Â¤Â°');
+      expect(hi.streakCount, 'Ã Â¤Â¦Ã Â¤Â¿Ã Â¤Â¨Ã Â¥â€¹Ã Â¤â€š Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾');
+      expect(hi.healthStatus, 'Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¥ÂÃ Â¤Â¯ Ã Â¤Â¸Ã Â¥ÂÃ Â¤Â¥Ã Â¤Â¿Ã Â¤Â¤Ã Â¤Â¿');
+      expect(hi.recentActivity, 'Ã Â¤Â¹Ã Â¤Â¾Ã Â¤Â² Ã Â¤â€¢Ã Â¥â‚¬ Ã Â¤â€”Ã Â¤Â¤Ã Â¤Â¿Ã Â¤ÂµÃ Â¤Â¿Ã Â¤Â§Ã Â¤Â¿');
+      expect(hi.streakDays(5), '5 Ã Â¤Â¦Ã Â¤Â¿Ã Â¤Â¨Ã Â¥â€¹Ã Â¤â€š Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¸Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾');
 
       // Nutrition
-      expect(hi.logMeal, 'भोजन दर्ज करें');
-      expect(hi.fastingActive, 'उपवास सक्रिय');
-      expect(hi.calories, 'कैलोरी');
-      expect(hi.macros, 'मैक्रोज़');
-      expect(hi.protein, 'प्रोटीन');
-      expect(hi.carbs, 'कार्ब्स');
-      expect(hi.fats, 'वसा');
-      expect(hi.waterIntake, 'पानी का सेवन');
-      expect(hi.caloriesValue(2000), '2000 किलोकैलोरी');
-      expect(hi.waterGlasses(5), '5 गिलास');
+      expect(hi.logMeal, 'Ã Â¤Â­Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¨ Ã Â¤Â¦Ã Â¤Â°Ã Â¥ÂÃ Â¤Å“ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.fastingActive, 'Ã Â¤â€°Ã Â¤ÂªÃ Â¤ÂµÃ Â¤Â¾Ã Â¤Â¸ Ã Â¤Â¸Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â°Ã Â¤Â¿Ã Â¤Â¯');
+      expect(hi.calories, 'Ã Â¤â€¢Ã Â¥Ë†Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â°Ã Â¥â‚¬');
+      expect(hi.macros, 'Ã Â¤Â®Ã Â¥Ë†Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â°Ã Â¥â€¹Ã Â¤Å“Ã Â¤Â¼');
+      expect(hi.protein, 'Ã Â¤ÂªÃ Â¥ÂÃ Â¤Â°Ã Â¥â€¹Ã Â¤Å¸Ã Â¥â‚¬Ã Â¤Â¨');
+      expect(hi.carbs, 'Ã Â¤â€¢Ã Â¤Â¾Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¬Ã Â¥ÂÃ Â¤Â¸');
+      expect(hi.fats, 'Ã Â¤ÂµÃ Â¤Â¸Ã Â¤Â¾');
+      expect(hi.waterIntake, 'Ã Â¤ÂªÃ Â¤Â¾Ã Â¤Â¨Ã Â¥â‚¬ Ã Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¥â€¡Ã Â¤ÂµÃ Â¤Â¨');
+      expect(hi.caloriesValue(2000), '2000 Ã Â¤â€¢Ã Â¤Â¿Ã Â¤Â²Ã Â¥â€¹Ã Â¤â€¢Ã Â¥Ë†Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â°Ã Â¥â‚¬');
+      expect(hi.waterGlasses(5), '5 Ã Â¤â€”Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾Ã Â¤Â¸');
 
       // Vitals
-      expect(hi.steps, 'कदम');
-      expect(hi.heartRate, 'हृदय गति');
-      expect(hi.sleep, 'नींद');
-      expect(hi.bloodGlucose, 'रक्त शर्करा');
-      expect(hi.bloodPressure, 'रक्तचाप');
-      expect(hi.hba1c, 'एचबीए1सी');
-      expect(hi.weight, 'वजन');
-      expect(hi.stepsValue(8000), '8000 कदम');
+      expect(hi.steps, 'Ã Â¤â€¢Ã Â¤Â¦Ã Â¤Â®');
+      expect(hi.heartRate, 'Ã Â¤Â¹Ã Â¥Æ’Ã Â¤Â¦Ã Â¤Â¯ Ã Â¤â€”Ã Â¤Â¤Ã Â¤Â¿');
+      expect(hi.sleep, 'Ã Â¤Â¨Ã Â¥â‚¬Ã Â¤â€šÃ Â¤Â¦');
+      expect(hi.bloodGlucose, 'Ã Â¤Â°Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â¤ Ã Â¤Â¶Ã Â¤Â°Ã Â¥ÂÃ Â¤â€¢Ã Â¤Â°Ã Â¤Â¾');
+      expect(hi.bloodPressure, 'Ã Â¤Â°Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â¤Ã Â¤Å¡Ã Â¤Â¾Ã Â¤Âª');
+      expect(hi.hba1c, 'Ã Â¤ÂÃ Â¤Å¡Ã Â¤Â¬Ã Â¥â‚¬Ã Â¤Â1Ã Â¤Â¸Ã Â¥â‚¬');
+      expect(hi.weight, 'Ã Â¤ÂµÃ Â¤Å“Ã Â¤Â¨');
+      expect(hi.stepsValue(8000), '8000 Ã Â¤â€¢Ã Â¤Â¦Ã Â¤Â®');
 
       // UI States
-      expect(hi.loading, 'लोड हो रहा है...');
-      expect(hi.errorTitle, 'कुछ गड़बड़ हुई');
-      expect(hi.emptyTitle, 'कोई जानकारी नहीं मिली');
-      expect(hi.offlineMode, 'ऑफ़लाइन मोड');
-      expect(hi.syncPending, 'सिंक होना बाकी है');
-      expect(hi.syncSuccess, 'सफलतापूर्वक सिंक हुआ');
-      expect(hi.noInternet, 'इंटरनेट कनेक्शन नहीं है');
+      expect(hi.loading, 'Ã Â¤Â²Ã Â¥â€¹Ã Â¤Â¡ Ã Â¤Â¹Ã Â¥â€¹ Ã Â¤Â°Ã Â¤Â¹Ã Â¤Â¾ Ã Â¤Â¹Ã Â¥Ë†...');
+      expect(hi.errorTitle, 'Ã Â¤â€¢Ã Â¥ÂÃ Â¤â€º Ã Â¤â€”Ã Â¤Â¡Ã Â¤Â¼Ã Â¤Â¬Ã Â¤Â¡Ã Â¤Â¼ Ã Â¤Â¹Ã Â¥ÂÃ Â¤Ë†');
+      expect(hi.emptyTitle, 'Ã Â¤â€¢Ã Â¥â€¹Ã Â¤Ë† Ã Â¤Å“Ã Â¤Â¾Ã Â¤Â¨Ã Â¤â€¢Ã Â¤Â¾Ã Â¤Â°Ã Â¥â‚¬ Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â®Ã Â¤Â¿Ã Â¤Â²Ã Â¥â‚¬');
+      expect(hi.offlineMode, 'Ã Â¤â€˜Ã Â¤Â«Ã Â¤Â¼Ã Â¤Â²Ã Â¤Â¾Ã Â¤â€¡Ã Â¤Â¨ Ã Â¤Â®Ã Â¥â€¹Ã Â¤Â¡');
+      expect(hi.syncPending, 'Ã Â¤Â¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€¢ Ã Â¤Â¹Ã Â¥â€¹Ã Â¤Â¨Ã Â¤Â¾ Ã Â¤Â¬Ã Â¤Â¾Ã Â¤â€¢Ã Â¥â‚¬ Ã Â¤Â¹Ã Â¥Ë†');
+      expect(hi.syncSuccess, 'Ã Â¤Â¸Ã Â¤Â«Ã Â¤Â²Ã Â¤Â¤Ã Â¤Â¾Ã Â¤ÂªÃ Â¥â€šÃ Â¤Â°Ã Â¥ÂÃ Â¤ÂµÃ Â¤â€¢ Ã Â¤Â¸Ã Â¤Â¿Ã Â¤â€šÃ Â¤â€¢ Ã Â¤Â¹Ã Â¥ÂÃ Â¤â€ ');
+      expect(hi.noInternet, 'Ã Â¤â€¡Ã Â¤â€šÃ Â¤Å¸Ã Â¤Â°Ã Â¤Â¨Ã Â¥â€¡Ã Â¤Å¸ Ã Â¤â€¢Ã Â¤Â¨Ã Â¥â€¡Ã Â¤â€¢Ã Â¥ÂÃ Â¤Â¶Ã Â¤Â¨ Ã Â¤Â¨Ã Â¤Â¹Ã Â¥â‚¬Ã Â¤â€š Ã Â¤Â¹Ã Â¥Ë†');
 
       // Auth
-      expect(hi.login, 'लॉग इन करें');
-      expect(hi.logout, 'लॉग आउट करें');
-      expect(hi.phoneNumber, 'फ़ोन नंबर');
-      expect(hi.verifyOtp, 'ओटीपी सत्यापित करें');
-      expect(hi.welcomeTitle, 'फिटकर्मा में आपका स्वागत है');
+      expect(hi.login, 'Ã Â¤Â²Ã Â¥â€°Ã Â¤â€” Ã Â¤â€¡Ã Â¤Â¨ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.logout, 'Ã Â¤Â²Ã Â¥â€°Ã Â¤â€” Ã Â¤â€ Ã Â¤â€°Ã Â¤Å¸ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.phoneNumber, 'Ã Â¤Â«Ã Â¤Â¼Ã Â¥â€¹Ã Â¤Â¨ Ã Â¤Â¨Ã Â¤â€šÃ Â¤Â¬Ã Â¤Â°');
+      expect(hi.verifyOtp, 'Ã Â¤â€œÃ Â¤Å¸Ã Â¥â‚¬Ã Â¤ÂªÃ Â¥â‚¬ Ã Â¤Â¸Ã Â¤Â¤Ã Â¥ÂÃ Â¤Â¯Ã Â¤Â¾Ã Â¤ÂªÃ Â¤Â¿Ã Â¤Â¤ Ã Â¤â€¢Ã Â¤Â°Ã Â¥â€¡Ã Â¤â€š');
+      expect(hi.welcomeTitle, 'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾ Ã Â¤Â®Ã Â¥â€¡Ã Â¤â€š Ã Â¤â€ Ã Â¤ÂªÃ Â¤â€¢Ã Â¤Â¾ Ã Â¤Â¸Ã Â¥ÂÃ Â¤ÂµÃ Â¤Â¾Ã Â¤â€”Ã Â¤Â¤ Ã Â¤Â¹Ã Â¥Ë†');
 
       // AI Coach
-      expect(hi.aiCoach, 'फिटकर्मा एआई कोच');
+      expect(hi.aiCoach, 'Ã Â¤Â«Ã Â¤Â¿Ã Â¤Å¸Ã Â¤â€¢Ã Â¤Â°Ã Â¥ÂÃ Â¤Â®Ã Â¤Â¾ Ã Â¤ÂÃ Â¤â€ Ã Â¤Ë† Ã Â¤â€¢Ã Â¥â€¹Ã Â¤Å¡');
     });
 
     test('Missing translation keys fall back deterministically to English', () {
       const partial = _TestPartialRegionalStrings();
 
       // Custom overridden key returns regional translation
-      expect(partial.dashboard, 'रीजनल डैशबोर्ड');
+      expect(partial.dashboard, 'Ã Â¤Â°Ã Â¥â‚¬Ã Â¤Å“Ã Â¤Â¨Ã Â¤Â² Ã Â¤Â¡Ã Â¥Ë†Ã Â¤Â¶Ã Â¤Â¬Ã Â¥â€¹Ã Â¤Â°Ã Â¥ÂÃ Â¤Â¡');
 
       // Unimplemented keys fall back to EnglishStrings cleanly
       expect(partial.save, 'Save');

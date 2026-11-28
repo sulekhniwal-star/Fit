@@ -1,13 +1,12 @@
-import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/core/providers/app_providers.dart';
 import 'package:fitkarma/core/routing/app_router.dart';
 import 'package:fitkarma/shared/presentation/theme/app_theme.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
+import 'package:cupertino_ui/cupertino_ui.dart' show GlobalCupertinoLocalizations;
+import 'package:flutter_localizations/flutter_localizations.dart' show GlobalWidgetsLocalizations;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:material_ui/material_ui.dart';
 
 /// Root Application Widget for FitKarma with declarative GoRouter navigation,
 /// dynamic locale switching, and dark design system.

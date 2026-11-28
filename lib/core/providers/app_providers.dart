@@ -17,6 +17,7 @@ import 'package:fitkarma/core/services/sentry_crash_reporter.dart';
 import 'package:fitkarma/core/services/sensitive_data_redactor.dart';
 import 'package:fitkarma/core/sync/sync_engine_contract.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod/legacy.dart';
 
 /// Application configuration provider. Must be overridden with active config at bootstrap.
 final appConfigProvider = Provider<AppConfig>((ref) {

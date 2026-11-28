@@ -217,7 +217,7 @@ class AppConsentDialog extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         const Text(
-                          '• ',
+                          'Ã¢â‚¬Â¢ ',
                           style: TextStyle(color: AppColors.primary),
                         ),
                         Expanded(

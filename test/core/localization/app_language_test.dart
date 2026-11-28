@@ -25,33 +25,33 @@ void main() {
 
       expect(AppLanguage.hindi.code, 'hi');
       expect(AppLanguage.hindi.englishName, 'Hindi');
-      expect(AppLanguage.hindi.nativeName, 'हिन्दी');
+      expect(AppLanguage.hindi.nativeName, 'Ã Â¤Â¹Ã Â¤Â¿Ã Â¤Â¨Ã Â¥ÂÃ Â¤Â¦Ã Â¥â‚¬');
       expect(AppLanguage.hindi.isSupported, isTrue);
       expect(AppLanguage.hindi.isPreparedExpansion, isFalse);
 
       expect(AppLanguage.tamil.code, 'ta');
-      expect(AppLanguage.tamil.nativeName, 'தமிழ்');
+      expect(AppLanguage.tamil.nativeName, 'Ã Â®Â¤Ã Â®Â®Ã Â®Â¿Ã Â®Â´Ã Â¯Â');
       expect(AppLanguage.tamil.isSupported, isFalse);
       expect(AppLanguage.tamil.isPreparedExpansion, isTrue);
 
       expect(AppLanguage.telugu.code, 'te');
-      expect(AppLanguage.telugu.nativeName, 'తెలుగు');
+      expect(AppLanguage.telugu.nativeName, 'Ã Â°Â¤Ã Â±â€ Ã Â°Â²Ã Â±ÂÃ Â°â€”Ã Â±Â');
       expect(AppLanguage.telugu.isSupported, isFalse);
 
       expect(AppLanguage.gujarati.code, 'gu');
-      expect(AppLanguage.gujarati.nativeName, 'ગુજરાતી');
+      expect(AppLanguage.gujarati.nativeName, 'Ã Âªâ€”Ã Â«ÂÃ ÂªÅ“Ã ÂªÂ°Ã ÂªÂ¾Ã ÂªÂ¤Ã Â«â‚¬');
       expect(AppLanguage.gujarati.isSupported, isFalse);
 
       expect(AppLanguage.bengali.code, 'bn');
-      expect(AppLanguage.bengali.nativeName, 'বাংলা');
+      expect(AppLanguage.bengali.nativeName, 'Ã Â¦Â¬Ã Â¦Â¾Ã Â¦â€šÃ Â¦Â²Ã Â¦Â¾');
       expect(AppLanguage.bengali.isSupported, isFalse);
 
       expect(AppLanguage.marathi.code, 'mr');
-      expect(AppLanguage.marathi.nativeName, 'मराठी');
+      expect(AppLanguage.marathi.nativeName, 'Ã Â¤Â®Ã Â¤Â°Ã Â¤Â¾Ã Â¤Â Ã Â¥â‚¬');
       expect(AppLanguage.marathi.isSupported, isFalse);
 
       expect(AppLanguage.punjabi.code, 'pa');
-      expect(AppLanguage.punjabi.nativeName, 'ਪੰਜਾਬੀ');
+      expect(AppLanguage.punjabi.nativeName, 'Ã Â¨ÂªÃ Â©Â°Ã Â¨Å“Ã Â¨Â¾Ã Â¨Â¬Ã Â©â‚¬');
       expect(AppLanguage.punjabi.isSupported, isFalse);
     });
 
