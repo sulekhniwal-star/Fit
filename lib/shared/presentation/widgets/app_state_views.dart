@@ -4,7 +4,7 @@ import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
 import 'package:fitkarma/shared/presentation/theme/app_typography.dart';
 import 'package:fitkarma/shared/presentation/widgets/app_progress_indicator.dart';
 import 'package:fitkarma/shared/presentation/widgets/primary_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Reusable Empty State view for food logs, workouts, or family members.
 ///

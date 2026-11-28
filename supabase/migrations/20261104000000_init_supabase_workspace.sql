@@ -23,3 +23,4 @@ $$;
 
 COMMENT ON FUNCTION public.update_updated_at_column() IS
   'Universal trigger function to update updated_at timestamp on row mutations.';
+

@@ -2,7 +2,7 @@ import 'package:fitkarma/shared/presentation/accessibility/accessible_touch_targ
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
 import 'package:fitkarma/shared/presentation/theme/app_typography.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Secondary surface-elevated button for non-primary actions.
 class SecondaryButton extends StatelessWidget {
@@ -175,4 +175,3 @@ class AppIconButton extends StatelessWidget {
     );
   }
 }
-

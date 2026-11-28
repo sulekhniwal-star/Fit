@@ -43,3 +43,4 @@ supabase/
    ```bash
    node scripts/db_migration_lint.js
    ```
+

@@ -2,7 +2,7 @@ import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
 import 'package:fitkarma/shared/presentation/theme/app_typography.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Inline error panel suitable for Bento card grids, form errors, or data blocks.
 class AppErrorPanel extends StatelessWidget {

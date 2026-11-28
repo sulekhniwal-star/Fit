@@ -19,3 +19,4 @@ FitKarma enforces strict separation of environments to guarantee user privacy, p
    The service role key bypasses Row Level Security (RLS) entirely. It is restricted strictly to server-side Edge Functions and automated cron maintenance jobs.
 3. **Seed Restrictions**:
    Seed data fixtures (`supabase/seed.sql`) are hard-blocked from running against any database reporting `app.environment = 'production'`.
+

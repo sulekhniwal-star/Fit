@@ -16,3 +16,4 @@ The `supabase/seeds/` directory holds modular seed data fixtures for local devel
    - `02_sample_vitals.sql`: Sample heart rate, steps, and glucose logs for local UI verification.
 4. **Production Protection**:
    `supabase/seed.sql` checks the PostgreSQL `app.environment` setting. Attempting to run seeds in production halts execution immediately with an exception.
+

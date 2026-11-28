@@ -1,6 +1,6 @@
 import 'package:fitkarma/core/config/app_config.dart';
 import 'package:fitkarma/core/providers/app_providers.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 

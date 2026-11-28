@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// FitKarma Shared Visual & Theme Color Tokens.
 /// Conforms to Brain/ui_spec.md Section 13.

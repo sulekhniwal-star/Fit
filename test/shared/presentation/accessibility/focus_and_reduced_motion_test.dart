@@ -1,6 +1,6 @@
 import 'package:fitkarma/shared/presentation/accessibility/accessible_focus.dart';
 import 'package:fitkarma/shared/presentation/accessibility/reduced_motion_helper.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 

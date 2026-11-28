@@ -128,6 +128,66 @@ if (!fs.existsSync(SEED_FILE)) {
   }
 }
 
+// 4. Verify Universal RLS and Schema Completeness
+const TESTS_DIR = path.join(SUPABASE_DIR, 'tests');
+const confirmedTables = [
+  'profiles',
+  'food_catalog',
+  'recipes',
+  'cooking_multipliers',
+  'health_observations',
+  'food_logs',
+  'workouts',
+  'sleep_recovery_logs',
+  'habits',
+  'medications',
+  'family_health_relationships',
+  'entitlements',
+  'push_tokens',
+  'storage_assets',
+  'audit_deletion_operations',
+];
+
+const allMigrationSql = fs.readdirSync(MIGRATIONS_DIR)
+  .filter(f => f.endsWith('.sql'))
+  .map(f => fs.readFileSync(path.join(MIGRATIONS_DIR, f), 'utf8'))
+  .join('\n');
+
+// Check all confirmed tables are created and have RLS enabled
+confirmedTables.forEach(tableName => {
+  const tableCreateRegex = new RegExp(`CREATE\\s+TABLE\\s+(?:IF\\s+NOT\\s+EXISTS\\s+)?public\\.${tableName}\\b`, 'i');
+  const rlsEnableRegex = new RegExp(`ALTER\\s+TABLE\\s+public\\.${tableName}\\s+ENABLE\\s+ROW\\s+LEVEL\\s+SECURITY`, 'i');
+
+  if (!tableCreateRegex.test(allMigrationSql)) {
+    logError(`Missing CREATE TABLE for confirmed entity: public.${tableName}`);
+  }
+  if (!rlsEnableRegex.test(allMigrationSql)) {
+    logError(`Missing ENABLE ROW LEVEL SECURITY for: public.${tableName}`);
+  }
+});
+
+if (errors === 0) {
+  logOk(`Verified all ${confirmedTables.length} confirmed entities have RLS enabled.`);
+}
+
+// 5. Verify pgTAP Test Suite
+if (!fs.existsSync(TESTS_DIR)) {
+  logError(`Missing tests directory: ${TESTS_DIR}`);
+} else {
+  const testFiles = fs.readdirSync(TESTS_DIR).filter(f => f.endsWith('.sql'));
+  if (testFiles.length === 0) {
+    logError('No pgTAP test files found in supabase/tests/');
+  } else {
+    logOk(`Found ${testFiles.length} pgTAP test file(s) in supabase/tests/.`);
+    testFiles.forEach(tf => {
+      const content = fs.readFileSync(path.join(TESTS_DIR, tf), 'utf8');
+      if (!content.includes('plan(') || !content.includes('finish()')) {
+        logError(`Test file "${tf}" is missing standard pgTAP plan() or finish() blocks.`);
+      }
+    });
+  }
+}
+
 // Summary
 console.log(`\nDB-001 completed with ${errors} error(s) and ${warnings} warning(s).`);
 
@@ -138,3 +198,4 @@ if (errors > 0) {
   console.log('\nSUCCESS: Database migration validation passed.');
   process.exit(0);
 }
+

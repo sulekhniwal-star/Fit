@@ -1,12 +1,14 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:fitkarma/core/localization/ai_phrasing_config.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:fitkarma/core/localization/app_locale_notifier.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/core/providers/app_providers.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   group('AppLocaleNotifier & State Unit Tests', () {

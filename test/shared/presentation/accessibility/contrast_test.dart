@@ -1,6 +1,6 @@
 import 'package:fitkarma/shared/presentation/accessibility/accessibility_contrast.dart';
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

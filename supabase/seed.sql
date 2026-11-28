@@ -16,3 +16,4 @@ END $$;
 -- Individual modular seed files reside in `supabase/seeds/`.
 
 SELECT 'FitKarma local database initialized with seed safety guards.' AS status;
+

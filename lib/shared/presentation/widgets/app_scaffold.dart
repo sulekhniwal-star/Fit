@@ -1,6 +1,6 @@
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
 import 'package:fitkarma/shared/presentation/widgets/app_offline_indicator.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Central theme-aware and offline-aware Scaffold wrapper for FitKarma screens.
 class AppScaffold extends StatelessWidget {

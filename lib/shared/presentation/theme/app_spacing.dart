@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// FitKarma Spacing Scale, Radii, and Sizing Conventions.
 /// Conforms to Brain/ui_spec.md Section 13.

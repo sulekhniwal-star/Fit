@@ -4,6 +4,52 @@ All notable changes, documentation audits, and architecture decisions for FitKar
 
 ---
 
+## [2026-11-04] — Baseline Schema and Universal RLS (TASK 012B)
+
+### 1. Physical Baseline Schema for 15 Confirmed Entities
+- Created versioned migration `supabase/migrations/20261104000001_baseline_schema_and_rls.sql` establishing physical baseline tables for all 15 CONFIRMED concepts from `Brain/data_model.md`:
+  - `public.profiles`: Identity, display name, locale, metadata.
+  - `public.food_catalog`: Indian food catalog with system items and user-custom items.
+  - `public.recipes`: User recipes, servings, calorie totals.
+  - `public.cooking_multipliers`: Raw-to-cooked yield multipliers with system presets.
+  - `public.health_observations`: Metric observations (steps, HR, HRV, BP, glucose, weight, sleep).
+  - `public.food_logs`: Daily meal logs with portion sizes and macronutrients.
+  - `public.workouts`: Logged workouts, calories burned, source attribution.
+  - `public.sleep_recovery_logs`: Sleep duration, sleep score, recovery score.
+  - `public.habits`: Habit definitions, target frequency, unit, and state.
+  - `public.medications`: Daily medications, dosage, frequency, instructions.
+  - `public.family_health_relationships`: Consented family connections with bidirectional status.
+  - `public.entitlements`: Monetization plan codes, status, and validity ranges.
+  - `public.push_tokens`: Push notification device tokens and platforms.
+  - `public.storage_assets`: Metadata pointers for private storage assets.
+  - `public.audit_deletion_operations`: DPDP Act 2023 erasure and export request tracking.
+
+### 2. Universal Default-Deny Row Level Security (RLS)
+- Enabled RLS on all 15 tables with explicit owner-isolated policies (`auth.uid() = user_id`).
+- Implemented special policies for system-accessible catalogs (`food_catalog`, `cooking_multipliers`) allowing read access to system entries (`is_system = true`) while strictly scoping writes and personal entries.
+- Implemented participant-scoped policies on `family_health_relationships` allowing either party to read and update consent states.
+
+### 3. Private Storage Buckets
+- Configured 4 private storage buckets (`meal_photos`, `medical_reports`, `voice_notes`, `data_exports`) with `public = false`.
+- Enforced owner-isolated path policies (`auth.uid()::text = (storage.foldername(name))[1]`) on `storage.objects`.
+
+### 4. Cascading Erasure Function Foundation
+- Created `public.delete_user_data(target_user_id uuid)` with `SECURITY DEFINER` access controls.
+- Enforces caller authorization (target user or `service_role`), deletes records across all user-owned tables in dependency order, removes storage assets, and logs the operation in `audit_deletion_operations`.
+
+### 5. Automated pgTAP Isolation Tests & CI Gate Enhancement
+- Created `supabase/tests/00000_rls_isolation_test.sql` containing 22 pgTAP assertions testing:
+  - RLS enablement on all 15 tables.
+  - Function existence for `delete_user_data(uuid)`.
+  - Anonymous access rejection on user tables.
+  - Cross-user tenant isolation (User B cannot read User A's data).
+  - System food catalog visibility to authenticated users vs personal isolation.
+  - Unauthorized invocation rejection on `delete_user_data`.
+- Enhanced `scripts/db_migration_lint.js` to automatically verify RLS enablement on all 15 confirmed entities and validate pgTAP test suite integrity.
+- Documented [ADR-018](decisions.md) in `Brain/decisions.md`.
+
+---
+
 ## [2026-11-04] — Supabase Project, Local Stack and Versioned Migrations (TASK 012A)
 
 ### 1. Supabase Local Configuration & Workspace Foundation

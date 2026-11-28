@@ -1,11 +1,13 @@
+import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:fitkarma/core/localization/app_language.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
 import 'package:fitkarma/shared/presentation/theme/app_theme.dart';
 import 'package:fitkarma/shared/presentation/widgets/widgets.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 Widget _wrapTestWidget(Widget child, {Locale locale = const Locale('en')}) {
   return MaterialApp(

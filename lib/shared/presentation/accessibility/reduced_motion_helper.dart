@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Utilities for respecting vestibular and accessibility preferences for reduced motion.
 ///

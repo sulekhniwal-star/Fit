@@ -1,5 +1,5 @@
 import 'package:fitkarma/core/constants/app_constants.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Lightweight placeholder screen for unbuilt modular routes.
 class PlaceholderScreen extends StatelessWidget {

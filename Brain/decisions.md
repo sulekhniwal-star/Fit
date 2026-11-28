@@ -434,3 +434,9 @@ All concrete physical columns are recorded as `PROPOSED` specifications in `Brai
    - Complete JSON round-trip serialization with defensive validation on all primitives.  
 **Reason:** Ensures clinical-grade data integrity, eliminates vendor lock-in, and provides a unified, local-first foundation for multi-sensor health tracking and analytics.
 
+## ADR-018 — Baseline Relational Schema, Universal Default-Deny RLS & Cascading Erasure Foundation
+**Status:** Accepted (Task 012B)  
+**Decision:** Instantiated the physical baseline schema for all 15 CONFIRMED entities (`profiles`, `food_catalog`, `recipes`, `cooking_multipliers`, `health_observations`, `food_logs`, `workouts`, `sleep_recovery_logs`, `habits`, `medications`, `family_health_relationships`, `entitlements`, `push_tokens`, `storage_assets`, `audit_deletion_operations`) in `supabase/migrations/20261104000001_baseline_schema_and_rls.sql`. Enforced universal default-deny Row Level Security on every table, strict owner isolation (`auth.uid() = user_id`), foreign key cascading deletion (`REFERENCES auth.users(id) ON DELETE CASCADE`), private storage buckets (`meal_photos`, `medical_reports`, `voice_notes`, `data_exports`) with path-based owner isolation, and a `public.delete_user_data(target_user_id)` function foundation for DPDP Act 2023 compliance. Tested with a 22-assertion pgTAP isolation test suite (`supabase/tests/00000_rls_isolation_test.sql`) and verified via `npm run db:lint`.  
+**Reason:** Guarantees absolute tenant isolation at the database layer, ensures zero unauthenticated or cross-tenant data access, and provides the compliance foundation for right-to-be-forgotten user data erasure.
+
+

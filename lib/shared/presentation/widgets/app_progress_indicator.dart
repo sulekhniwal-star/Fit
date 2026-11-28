@@ -1,6 +1,6 @@
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Progress indicators adhering to FitKarma design tokens.
 class AppProgressIndicator extends StatelessWidget {

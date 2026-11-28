@@ -1,5 +1,5 @@
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Ensures any interactive child widget meets or exceeds the WCAG 2.1 touch target
 /// standard of at least 48.0dp x 48.0dp (per [AppSpacing.minTouchTarget]).

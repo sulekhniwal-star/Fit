@@ -8,7 +8,7 @@ import 'package:fitkarma/shared/presentation/widgets/app_state_views.dart';
 import 'package:fitkarma/shared/presentation/widgets/app_text_field.dart';
 import 'package:fitkarma/shared/presentation/widgets/bento_card.dart';
 import 'package:fitkarma/shared/presentation/widgets/primary_button.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Storybook-style Design System Showcase screen for previewing and verifying UI tokens.
 class DesignSystemShowcaseScreen extends StatefulWidget {

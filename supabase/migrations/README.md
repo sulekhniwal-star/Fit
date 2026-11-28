@@ -41,3 +41,4 @@ Timestamps must be monotonically increasing and reflect UTC time.
    Avoid un-guarded `DROP TABLE` or `DROP COLUMN` statements without prior migration deprecation phases.
 5. **CI Automated Linting**:
    Every PR executes `node scripts/db_migration_lint.js` to validate timestamp monotonicity, schema syntax, and RLS requirements.
+

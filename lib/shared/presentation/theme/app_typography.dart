@@ -1,5 +1,5 @@
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// FitKarma Typography System.
 /// Uses system typography fallback pending offline brand font packaging (Phase 13 OPEN DECISION).

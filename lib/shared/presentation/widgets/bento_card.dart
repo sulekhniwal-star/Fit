@@ -1,5 +1,5 @@
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Reusable Glassmorphism Bento Card container for dashboard and metrics surfaces.
 class BentoCard extends StatelessWidget {

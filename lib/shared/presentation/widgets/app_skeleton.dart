@@ -1,7 +1,7 @@
 import 'package:fitkarma/shared/presentation/accessibility/reduced_motion_helper.dart';
 import 'package:fitkarma/shared/presentation/theme/app_colors.dart';
 import 'package:fitkarma/shared/presentation/theme/app_spacing.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Shimmer/pulse loading skeleton placeholder for content loading states.
 class AppSkeleton extends StatefulWidget {
