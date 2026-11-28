@@ -77,6 +77,7 @@ abstract class SupabaseAuthGateway {
     required String token,
   });
   Future<Result<GoogleSignInOutcome>> signInWithGoogle();
+  Future<Result<void>> sendEmailRecoveryMagicLink({required String email});
   Future<Result<void>> signOut();
 }
 
@@ -195,6 +196,21 @@ class LiveSupabaseAuthGateway implements SupabaseAuthGateway {
   }
 
   @override
+  Future<Result<void>> sendEmailRecoveryMagicLink({
+    required String email,
+  }) async {
+    try {
+      await _auth.signInWithOtp(
+        email: email,
+        emailRedirectTo: 'fitkarma://auth-callback',
+      );
+      return const Result.success(null);
+    } catch (e, st) {
+      return Result.failure(_failureMapper.map(e, stackTrace: st));
+    }
+  }
+
+  @override
   Future<Result<void>> signOut() async {
     try {
       await _auth.signOut();
@@ -267,9 +283,11 @@ class MockSupabaseAuthGateway implements SupabaseAuthGateway {
   Future<Result<String?>> getAccessToken() async => Result.success(_accessToken);
 
   String? lastRequestedPhone;
+  String? lastRecoveryEmail;
   String expectedMockOtp = '123456';
   Failure? nextSendOtpFailure;
   Failure? nextVerifyOtpFailure;
+  Failure? nextRecoveryFailure;
   bool simulateGoogleCancel = false;
   Failure? nextGoogleFailure;
   String googleMockEmail = 'asha@fitkarma.in';
@@ -334,6 +352,34 @@ class MockSupabaseAuthGateway implements SupabaseAuthGateway {
     );
     setMockSession(snapshot);
     return Result.success(snapshot);
+  }
+
+  @override
+  Future<Result<void>> sendEmailRecoveryMagicLink({
+    required String email,
+  }) async {
+    try {
+      await _auth.signInWithOtp(
+        email: email,
+        emailRedirectTo: 'fitkarma://auth-callback',
+      );
+      return const Result.success(null);
+    } catch (e, st) {
+      return Result.failure(_failureMapper.map(e, stackTrace: st));
+    }
+  }
+
+  @override
+  Future<Result<void>> sendEmailRecoveryMagicLink({
+    required String email,
+  }) async {
+    final failure = nextRecoveryFailure;
+    if (failure != null) {
+      nextRecoveryFailure = null;
+      return Result.failure(failure);
+    }
+    lastRecoveryEmail = email;
+    return const Result.success(null);
   }
 
   @override

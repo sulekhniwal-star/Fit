@@ -14,8 +14,10 @@ final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>(
 GoRouter createRouter({
   required AuthNavNotifier authNotifier,
   String initialLocation = AppRoutes.onboarding,
+  WidgetBuilder? onboardingBuilder,
   WidgetBuilder? loginBuilder,
   WidgetBuilder? otpBuilder,
+  WidgetBuilder? doshaWellnessBuilder,
 }) {
   return GoRouter(
     navigatorKey: rootNavigatorKey,
@@ -44,6 +46,7 @@ GoRouter createRouter({
         path: AppRoutes.onboarding,
         name: 'onboarding',
         builder: (context, state) =>
+            onboardingBuilder?.call(context) ??
             const PlaceholderScreen(title: 'Onboarding'),
       ),
       GoRoute(
@@ -126,9 +129,19 @@ GoRouter createRouter({
         builder: (context, state) =>
             const PlaceholderScreen(title: 'Data Vault'),
       ),
+      GoRoute(
+        path: AppRoutes.wellnessDosha,
+        name: 'wellnessDosha',
+        builder: (context, state) =>
+            doshaWellnessBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Ayurveda & Dosha Wellness'),
+      ),
     ],
   );
 }
+
+/// Overridable builder for the onboarding screen (wired from app/features layer).
+final onboardingScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 
 /// Overridable builder for the login screen (wired from app/features layer).
 final loginScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
@@ -136,15 +149,22 @@ final loginScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 /// Overridable builder for the OTP verification screen (wired from app/features layer).
 final otpScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 
+/// Overridable builder for the Ayurveda/Dosha wellness screen (wired from app/features layer).
+final doshaWellnessScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
 /// Provider managing the active application GoRouter instance.
 final appRouterProvider = Provider<GoRouter>((ref) {
   final authNotifier = ref.watch(authNavNotifierProvider);
+  final onboardingBuilder = ref.watch(onboardingScreenBuilderProvider);
   final loginBuilder = ref.watch(loginScreenBuilderProvider);
   final otpBuilder = ref.watch(otpScreenBuilderProvider);
+  final doshaWellnessBuilder = ref.watch(doshaWellnessScreenBuilderProvider);
   return createRouter(
     authNotifier: authNotifier,
+    onboardingBuilder: onboardingBuilder,
     loginBuilder: loginBuilder,
     otpBuilder: otpBuilder,
+    doshaWellnessBuilder: doshaWellnessBuilder,
   );
 });
 

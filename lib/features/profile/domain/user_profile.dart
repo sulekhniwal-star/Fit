@@ -61,6 +61,21 @@ enum DietaryIdentity {
   }
 }
 
+/// Optional Ayurveda/Dosha lifestyle preference (non-medical wellness personalization).
+enum DoshaPreference {
+  vata,
+  pitta,
+  kapha,
+  balanced;
+
+  static DoshaPreference? tryParse(String? value) {
+    for (final d in DoshaPreference.values) {
+      if (d.name == value) return d;
+    }
+    return null;
+  }
+}
+
 class NutritionPreferences {
   final int? calorieTargetKcal;
   final double? proteinTargetG;
@@ -165,6 +180,9 @@ class UserProfile {
   final String languageCode;
   final DietaryIdentity dietaryIdentity;
   final NotificationPreferences notificationPreferences;
+  final DoshaPreference? doshaPreference;
+  final bool healthSyncEnabled;
+  final DateTime? consentAcceptedAt;
   final DateTime updatedAt;
   final bool isSynced;
 
@@ -181,6 +199,9 @@ class UserProfile {
     this.languageCode = 'en',
     this.dietaryIdentity = DietaryIdentity.vegetarian,
     this.notificationPreferences = const NotificationPreferences(),
+    this.doshaPreference,
+    this.healthSyncEnabled = false,
+    this.consentAcceptedAt,
     required this.updatedAt,
     this.isSynced = false,
   });
@@ -198,6 +219,10 @@ class UserProfile {
     String? languageCode,
     DietaryIdentity? dietaryIdentity,
     NotificationPreferences? notificationPreferences,
+    DoshaPreference? doshaPreference,
+    bool clearDoshaPreference = false,
+    bool? healthSyncEnabled,
+    DateTime? consentAcceptedAt,
     DateTime? updatedAt,
     bool? isSynced,
   }) {
@@ -215,6 +240,11 @@ class UserProfile {
       dietaryIdentity: dietaryIdentity ?? this.dietaryIdentity,
       notificationPreferences:
           notificationPreferences ?? this.notificationPreferences,
+      doshaPreference: clearDoshaPreference
+          ? null
+          : (doshaPreference ?? this.doshaPreference),
+      healthSyncEnabled: healthSyncEnabled ?? this.healthSyncEnabled,
+      consentAcceptedAt: consentAcceptedAt ?? this.consentAcceptedAt,
       updatedAt: updatedAt ?? this.updatedAt,
       isSynced: isSynced ?? this.isSynced,
     );

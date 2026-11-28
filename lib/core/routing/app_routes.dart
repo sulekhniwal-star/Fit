@@ -19,6 +19,7 @@ class AppRoutes {
   static const String subscriptions = '/subscriptions';
   static const String settings = '/settings';
   static const String dataVault = '/data-vault';
+  static const String wellnessDosha = '/wellness/dosha';
 
   /// List of public / unauthenticated routes
   static const Set<String> publicRoutes = {onboarding, login, otp};

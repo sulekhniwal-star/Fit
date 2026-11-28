@@ -12,6 +12,7 @@ import 'package:fitkarma/core/localization/app_locale_notifier.dart';
 import 'package:fitkarma/core/localization/app_strings.dart';
 import 'package:fitkarma/core/services/console_logging_service.dart';
 import 'package:fitkarma/core/services/crash_reporter_contract.dart';
+import 'package:fitkarma/core/services/local_data_wipe_coordinator.dart';
 import 'package:fitkarma/core/services/logging_service_contract.dart';
 import 'package:fitkarma/core/services/sentry_crash_reporter.dart';
 import 'package:fitkarma/core/services/sensitive_data_redactor.dart';
@@ -134,4 +135,11 @@ final supabaseServiceBoundaryProvider = Provider<SupabaseServiceBoundary>((
 /// Current authentication session snapshot.
 final authSessionProvider = Provider<AuthSessionSnapshot>((ref) {
   return ref.watch(supabaseAuthGatewayProvider).currentSession;
+});
+
+/// Fault-tolerant coordinator for wiping sensitive local stores on logout/expiry/erasure.
+final localDataWipeCoordinatorProvider = Provider<ILocalDataWipeCoordinator>((
+  ref,
+) {
+  return LocalDataWipeCoordinator();
 });

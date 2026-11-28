@@ -5,6 +5,8 @@ import 'package:fitkarma/core/providers/app_state_observer.dart';
 import 'package:fitkarma/core/routing/app_router.dart';
 import 'package:fitkarma/features/auth/presentation/otp_verification_screen.dart';
 import 'package:fitkarma/features/auth/presentation/phone_entry_screen.dart';
+import 'package:fitkarma/features/profile/presentation/onboarding/onboarding_flow_screen.dart';
+import 'package:fitkarma/features/profile/presentation/wellness/dosha_wellness_screen.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -21,11 +23,17 @@ void main() async {
         supabaseServiceBoundaryProvider.overrideWithValue(
           boot.supabase.service,
         ),
+        onboardingScreenBuilderProvider.overrideWithValue(
+          (_) => const OnboardingFlowScreen(),
+        ),
         loginScreenBuilderProvider.overrideWithValue(
           (_) => const PhoneEntryScreen(),
         ),
         otpScreenBuilderProvider.overrideWithValue(
           (_) => const OtpVerificationScreen(),
+        ),
+        doshaWellnessScreenBuilderProvider.overrideWithValue(
+          (_) => const DoshaWellnessScreen(),
         ),
       ],
       child: const FitKarmaApp(),

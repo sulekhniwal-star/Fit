@@ -17,6 +17,12 @@ class ProfileDto {
         'goals': profile.goals.map((g) => g.name).toList(growable: false),
         'activity_level': profile.activityLevel.name,
         'dietary_identity': profile.dietaryIdentity.name,
+        if (profile.doshaPreference != null)
+          'dosha_preference': profile.doshaPreference!.name,
+        'health_sync_enabled': profile.healthSyncEnabled,
+        if (profile.consentAcceptedAt != null)
+          'consent_accepted_at':
+              profile.consentAcceptedAt!.toUtc().toIso8601String(),
         'nutrition_preferences': {
           'calorie_target_kcal': profile.nutritionPreferences.calorieTargetKcal,
           'protein_target_g': profile.nutritionPreferences.proteinTargetG,
@@ -82,6 +88,13 @@ class ProfileDto {
       dietaryIdentity: DietaryIdentity.fromName(
         metadata['dietary_identity'] as String?,
       ),
+      doshaPreference: DoshaPreference.tryParse(
+        metadata['dosha_preference'] as String?,
+      ),
+      healthSyncEnabled: (metadata['health_sync_enabled'] as bool?) ?? false,
+      consentAcceptedAt: metadata['consent_accepted_at'] is String
+          ? DateTime.tryParse(metadata['consent_accepted_at'] as String)?.toUtc()
+          : null,
       nutritionPreferences: NutritionPreferences(
         calorieTargetKcal: (np['calorie_target_kcal'] as num?)?.toInt(),
         proteinTargetG: (np['protein_target_g'] as num?)?.toDouble(),
