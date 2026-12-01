@@ -113,6 +113,16 @@ abstract class AppStrings {
   String get syncPending;
   String get syncSuccess;
   String get noInternet;
+  String get syncStatusPending;
+  String get syncStatusSynced;
+  String get syncStatusConflict;
+  String get conflictTitle;
+  String get conflictExplanation;
+  String get conflictLocalLabel;
+  String get conflictServerLabel;
+  String get conflictKeepMine;
+  String get conflictKeepServer;
+  String get conflictMerge;
 
   // --- Auth & Account ---
   String get login;
@@ -349,6 +359,37 @@ class EnglishStrings extends AppStrings {
   String get noInternet => 'No internet connection';
 
   @override
+  String get syncStatusPending => 'Pending sync';
+
+  @override
+  String get syncStatusSynced => 'Synced';
+
+  @override
+  String get syncStatusConflict => 'Conflict';
+
+  @override
+  String get conflictTitle => 'Review Sync Conflict';
+
+  @override
+  String get conflictExplanation =>
+      'We noticed updates from another device and kept your local changes safe. Choose which version you would like to keep.';
+
+  @override
+  String get conflictLocalLabel => 'This Device (Local)';
+
+  @override
+  String get conflictServerLabel => 'Cloud (Other Device)';
+
+  @override
+  String get conflictKeepMine => 'Keep My Version';
+
+  @override
+  String get conflictKeepServer => 'Keep Cloud Version';
+
+  @override
+  String get conflictMerge => 'Merge Changes';
+
+  @override
   String get login => 'Log In';
 
   @override
@@ -396,6 +437,37 @@ class EnglishStrings extends AppStrings {
 /// and deterministically falls back to English without missing string errors.
 class HindiStrings extends EnglishStrings {
   const HindiStrings();
+
+  @override
+  String get syncStatusPending => 'सिंक लंबित';
+
+  @override
+  String get syncStatusSynced => 'सिंक हो गया';
+
+  @override
+  String get syncStatusConflict => 'टकराव';
+
+  @override
+  String get conflictTitle => 'सिंक टकराव की समीक्षा करें';
+
+  @override
+  String get conflictExplanation =>
+      'हमें किसी अन्य डिवाइस से अपडेट मिला है और हमने आपके स्थानीय बदलाव सुरक्षित रखे हैं। चुनें कि आप कौन सा संस्करण रखना चाहते हैं।';
+
+  @override
+  String get conflictLocalLabel => 'यह डिवाइस (स्थानीय)';
+
+  @override
+  String get conflictServerLabel => 'क्लाउड (अन्य डिवाइस)';
+
+  @override
+  String get conflictKeepMine => 'मेरा संस्करण रखें';
+
+  @override
+  String get conflictKeepServer => 'क्लाउड संस्करण रखें';
+
+  @override
+  String get conflictMerge => 'बदलाव मिलाएं';
 
   @override
   String get continueWithGoogle => 'Google से जारी रखें';

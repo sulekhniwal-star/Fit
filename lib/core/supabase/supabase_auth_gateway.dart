@@ -358,21 +358,6 @@ class MockSupabaseAuthGateway implements SupabaseAuthGateway {
   Future<Result<void>> sendEmailRecoveryMagicLink({
     required String email,
   }) async {
-    try {
-      await _auth.signInWithOtp(
-        email: email,
-        emailRedirectTo: 'fitkarma://auth-callback',
-      );
-      return const Result.success(null);
-    } catch (e, st) {
-      return Result.failure(_failureMapper.map(e, stackTrace: st));
-    }
-  }
-
-  @override
-  Future<Result<void>> sendEmailRecoveryMagicLink({
-    required String email,
-  }) async {
     final failure = nextRecoveryFailure;
     if (failure != null) {
       nextRecoveryFailure = null;

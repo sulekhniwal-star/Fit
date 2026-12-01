@@ -29,8 +29,7 @@ class LocalDataWipeCoordinator implements ILocalDataWipeCoordinator {
   final LoggingServiceContract? _logger;
   final Map<String, WipeStoreCallback> _stores = {};
 
-  LocalDataWipeCoordinator({LoggingServiceContract? logger})
-    : _logger = logger;
+  LocalDataWipeCoordinator({this._logger});
 
   @override
   void registerWipeableStore(String storeName, WipeStoreCallback wipeFn) {
