@@ -22,6 +22,7 @@ GoRouter createRouter({
   WidgetBuilder? stepsBuilder,
   WidgetBuilder? sleepBuilder,
   WidgetBuilder? moodBuilder,
+  WidgetBuilder? waterBuilder,
 }) {
   return GoRouter(
     navigatorKey: rootNavigatorKey,
@@ -163,6 +164,13 @@ GoRouter createRouter({
             moodBuilder?.call(context) ??
             const PlaceholderScreen(title: 'Mood'),
       ),
+      GoRoute(
+        path: AppRoutes.water,
+        name: 'water',
+        builder: (context, state) =>
+            waterBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Water Intake'),
+      ),
     ],
   );
 }
@@ -191,6 +199,9 @@ final sleepScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 /// Overridable builder for the mood tracking screen (wired from app/features layer).
 final moodScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 
+/// Overridable builder for the water tracking screen (wired from app/features layer).
+final waterScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
 /// Provider managing the active application GoRouter instance.
 final appRouterProvider = Provider<GoRouter>((ref) {
   final authNotifier = ref.watch(authNavNotifierProvider);
@@ -202,6 +213,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   final stepsBuilder = ref.watch(stepsScreenBuilderProvider);
   final sleepBuilder = ref.watch(sleepScreenBuilderProvider);
   final moodBuilder = ref.watch(moodScreenBuilderProvider);
+  final waterBuilder = ref.watch(waterScreenBuilderProvider);
   return createRouter(
     authNotifier: authNotifier,
     onboardingBuilder: onboardingBuilder,
@@ -212,6 +224,7 @@ final appRouterProvider = Provider<GoRouter>((ref) {
     stepsBuilder: stepsBuilder,
     sleepBuilder: sleepBuilder,
     moodBuilder: moodBuilder,
+    waterBuilder: waterBuilder,
   );
 });
 

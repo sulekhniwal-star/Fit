@@ -7,6 +7,7 @@ import 'package:fitkarma/features/auth/presentation/otp_verification_screen.dart
 import 'package:fitkarma/features/auth/presentation/phone_entry_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/mood/mood_tracking_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/sleep/sleep_tracking_screen.dart';
+import 'package:fitkarma/features/health_tracking/presentation/water/water_tracking_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/steps/step_tracking_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/weight/weight_tracking_screen.dart';
 import 'package:fitkarma/features/profile/presentation/onboarding/onboarding_flow_screen.dart';
@@ -50,6 +51,9 @@ void main() async {
         ),
         moodScreenBuilderProvider.overrideWithValue(
           (_) => const MoodTrackingScreen(),
+        ),
+        waterScreenBuilderProvider.overrideWithValue(
+          (_) => const WaterTrackingScreen(),
         ),
       ],
       child: const FitKarmaApp(),

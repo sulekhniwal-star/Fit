@@ -92,6 +92,8 @@ abstract class AppStrings {
   String get snacks;
   String caloriesValue(int amount);
   String waterGlasses(int count);
+  String waterMilliliters(int amount);
+  String waterLiters(double amount);
 
   // --- Vitals & Biomarkers ---
   String get steps;
@@ -306,6 +308,12 @@ class EnglishStrings extends AppStrings {
 
   @override
   String waterGlasses(int count) => '$count glass${count == 1 ? '' : 'es'}';
+
+  @override
+  String waterMilliliters(int amount) => '$amount mL';
+
+  @override
+  String waterLiters(double amount) => '${amount.toStringAsFixed(2)} L';
 
   @override
   String get steps => 'Steps';
@@ -612,6 +620,12 @@ class HindiStrings extends EnglishStrings {
 
   @override
   String waterGlasses(int count) => '$count Ã Â¤â€”Ã Â¤Â¿Ã Â¤Â²Ã Â¤Â¾Ã Â¤Â¸';
+
+  @override
+  String waterMilliliters(int amount) => '$amount \u092e\u093f.\u0932\u0940.';
+
+  @override
+  String waterLiters(double amount) => '${amount.toStringAsFixed(2)} \u0932\u0940.';
 
   @override
   String get steps => 'Ã Â¤â€¢Ã Â¤Â¦Ã Â¤Â®';
