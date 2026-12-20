@@ -18,6 +18,10 @@ GoRouter createRouter({
   WidgetBuilder? loginBuilder,
   WidgetBuilder? otpBuilder,
   WidgetBuilder? doshaWellnessBuilder,
+  WidgetBuilder? weightBuilder,
+  WidgetBuilder? stepsBuilder,
+  WidgetBuilder? sleepBuilder,
+  WidgetBuilder? moodBuilder,
 }) {
   return GoRouter(
     navigatorKey: rootNavigatorKey,
@@ -93,7 +97,9 @@ GoRouter createRouter({
       GoRoute(
         path: AppRoutes.sleep,
         name: 'sleep',
-        builder: (context, state) => const PlaceholderScreen(title: 'Sleep'),
+        builder: (context, state) =>
+            sleepBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Sleep'),
       ),
       GoRoute(
         path: AppRoutes.recovery,
@@ -136,6 +142,27 @@ GoRouter createRouter({
             doshaWellnessBuilder?.call(context) ??
             const PlaceholderScreen(title: 'Ayurveda & Dosha Wellness'),
       ),
+      GoRoute(
+        path: AppRoutes.weight,
+        name: 'weight',
+        builder: (context, state) =>
+            weightBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Weight Tracking'),
+      ),
+      GoRoute(
+        path: AppRoutes.steps,
+        name: 'steps',
+        builder: (context, state) =>
+            stepsBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Step Tracking'),
+      ),
+      GoRoute(
+        path: AppRoutes.mood,
+        name: 'mood',
+        builder: (context, state) =>
+            moodBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Mood'),
+      ),
     ],
   );
 }
@@ -152,6 +179,18 @@ final otpScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 /// Overridable builder for the Ayurveda/Dosha wellness screen (wired from app/features layer).
 final doshaWellnessScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 
+/// Overridable builder for the weight tracking screen (wired from app/features layer).
+final weightScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the step tracking screen (wired from app/features layer).
+final stepsScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the sleep tracking screen (wired from app/features layer).
+final sleepScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the mood tracking screen (wired from app/features layer).
+final moodScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
 /// Provider managing the active application GoRouter instance.
 final appRouterProvider = Provider<GoRouter>((ref) {
   final authNotifier = ref.watch(authNavNotifierProvider);
@@ -159,12 +198,20 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   final loginBuilder = ref.watch(loginScreenBuilderProvider);
   final otpBuilder = ref.watch(otpScreenBuilderProvider);
   final doshaWellnessBuilder = ref.watch(doshaWellnessScreenBuilderProvider);
+  final weightBuilder = ref.watch(weightScreenBuilderProvider);
+  final stepsBuilder = ref.watch(stepsScreenBuilderProvider);
+  final sleepBuilder = ref.watch(sleepScreenBuilderProvider);
+  final moodBuilder = ref.watch(moodScreenBuilderProvider);
   return createRouter(
     authNotifier: authNotifier,
     onboardingBuilder: onboardingBuilder,
     loginBuilder: loginBuilder,
     otpBuilder: otpBuilder,
     doshaWellnessBuilder: doshaWellnessBuilder,
+    weightBuilder: weightBuilder,
+    stepsBuilder: stepsBuilder,
+    sleepBuilder: sleepBuilder,
+    moodBuilder: moodBuilder,
   );
 });
 

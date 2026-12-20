@@ -20,6 +20,9 @@ class AppRoutes {
   static const String settings = '/settings';
   static const String dataVault = '/data-vault';
   static const String wellnessDosha = '/wellness/dosha';
+  static const String weight = '/health/weight';
+  static const String steps = '/health/steps';
+  static const String mood = '/health/mood';
 
   /// List of public / unauthenticated routes
   static const Set<String> publicRoutes = {onboarding, login, otp};
