@@ -23,6 +23,10 @@ GoRouter createRouter({
   WidgetBuilder? sleepBuilder,
   WidgetBuilder? moodBuilder,
   WidgetBuilder? waterBuilder,
+  WidgetBuilder? medicationsBuilder,
+  WidgetBuilder? bodyMeasurementsBuilder,
+  WidgetBuilder? habitsBuilder,
+  WidgetBuilder? vitalsBuilder,
 }) {
   return GoRouter(
     navigatorKey: rootNavigatorKey,
@@ -171,6 +175,34 @@ GoRouter createRouter({
             waterBuilder?.call(context) ??
             const PlaceholderScreen(title: 'Water Intake'),
       ),
+      GoRoute(
+        path: AppRoutes.medications,
+        name: 'medications',
+        builder: (context, state) =>
+            medicationsBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Medications'),
+      ),
+      GoRoute(
+        path: AppRoutes.bodyMeasurements,
+        name: 'bodyMeasurements',
+        builder: (context, state) =>
+            bodyMeasurementsBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Body Measurements'),
+      ),
+      GoRoute(
+        path: AppRoutes.habits,
+        name: 'habits',
+        builder: (context, state) =>
+            habitsBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Habits'),
+      ),
+      GoRoute(
+        path: AppRoutes.vitals,
+        name: 'vitals',
+        builder: (context, state) =>
+            vitalsBuilder?.call(context) ??
+            const PlaceholderScreen(title: 'Blood Pressure & Glucose'),
+      ),
     ],
   );
 }
@@ -202,6 +234,18 @@ final moodScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 /// Overridable builder for the water tracking screen (wired from app/features layer).
 final waterScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
 
+/// Overridable builder for the medication tracking screen (wired from app/features layer).
+final medicationsScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the body measurements screen (wired from app/features layer).
+final bodyMeasurementsScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the habit tracking screen (wired from app/features layer).
+final habitsScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
+/// Overridable builder for the vitals (BP & glucose) screen (wired from app/features layer).
+final vitalsScreenBuilderProvider = Provider<WidgetBuilder?>((ref) => null);
+
 /// Provider managing the active application GoRouter instance.
 final appRouterProvider = Provider<GoRouter>((ref) {
   final authNotifier = ref.watch(authNavNotifierProvider);
@@ -214,6 +258,12 @@ final appRouterProvider = Provider<GoRouter>((ref) {
   final sleepBuilder = ref.watch(sleepScreenBuilderProvider);
   final moodBuilder = ref.watch(moodScreenBuilderProvider);
   final waterBuilder = ref.watch(waterScreenBuilderProvider);
+  final medicationsBuilder = ref.watch(medicationsScreenBuilderProvider);
+  final bodyMeasurementsBuilder = ref.watch(
+    bodyMeasurementsScreenBuilderProvider,
+  );
+  final habitsBuilder = ref.watch(habitsScreenBuilderProvider);
+  final vitalsBuilder = ref.watch(vitalsScreenBuilderProvider);
   return createRouter(
     authNotifier: authNotifier,
     onboardingBuilder: onboardingBuilder,
@@ -225,6 +275,10 @@ final appRouterProvider = Provider<GoRouter>((ref) {
     sleepBuilder: sleepBuilder,
     moodBuilder: moodBuilder,
     waterBuilder: waterBuilder,
+    medicationsBuilder: medicationsBuilder,
+    bodyMeasurementsBuilder: bodyMeasurementsBuilder,
+    habitsBuilder: habitsBuilder,
+    vitalsBuilder: vitalsBuilder,
   );
 });
 

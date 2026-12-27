@@ -24,6 +24,10 @@ class AppRoutes {
   static const String steps = '/health/steps';
   static const String mood = '/health/mood';
   static const String water = '/health/water';
+  static const String medications = '/health/medications';
+  static const String bodyMeasurements = '/health/body-measurements';
+  static const String habits = '/health/habits';
+  static const String vitals = '/health/vitals';
 
   /// List of public / unauthenticated routes
   static const Set<String> publicRoutes = {onboarding, login, otp};

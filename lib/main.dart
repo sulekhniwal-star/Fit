@@ -5,6 +5,10 @@ import 'package:fitkarma/core/providers/app_state_observer.dart';
 import 'package:fitkarma/core/routing/app_router.dart';
 import 'package:fitkarma/features/auth/presentation/otp_verification_screen.dart';
 import 'package:fitkarma/features/auth/presentation/phone_entry_screen.dart';
+import 'package:fitkarma/features/health_tracking/presentation/body_measurements/body_measurement_screen.dart';
+import 'package:fitkarma/features/health_tracking/presentation/habits/habit_tracking_screen.dart';
+import 'package:fitkarma/features/health_tracking/presentation/medications/medication_tracking_screen.dart';
+import 'package:fitkarma/features/health_tracking/presentation/vitals/vitals_tracking_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/mood/mood_tracking_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/sleep/sleep_tracking_screen.dart';
 import 'package:fitkarma/features/health_tracking/presentation/water/water_tracking_screen.dart';
@@ -54,6 +58,18 @@ void main() async {
         ),
         waterScreenBuilderProvider.overrideWithValue(
           (_) => const WaterTrackingScreen(),
+        ),
+        medicationsScreenBuilderProvider.overrideWithValue(
+          (_) => const MedicationTrackingScreen(),
+        ),
+        bodyMeasurementsScreenBuilderProvider.overrideWithValue(
+          (_) => const BodyMeasurementScreen(),
+        ),
+        habitsScreenBuilderProvider.overrideWithValue(
+          (_) => const HabitTrackingScreen(),
+        ),
+        vitalsScreenBuilderProvider.overrideWithValue(
+          (_) => const VitalsTrackingScreen(),
         ),
       ],
       child: const FitKarmaApp(),

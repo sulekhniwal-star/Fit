@@ -1,10 +1,12 @@
 import 'package:drift/drift.dart';
 import 'package:fitkarma/core/database/daos/app_settings_dao.dart';
+import 'package:fitkarma/core/database/daos/nutrition_catalog_dao.dart';
 import 'package:fitkarma/core/database/daos/profile_dao.dart';
 import 'package:fitkarma/core/database/daos/sync_outbox_dao.dart';
 import 'package:fitkarma/core/database/daos/wellness_profile_dao.dart';
 import 'package:fitkarma/core/database/database_connection_factory.dart';
 import 'package:fitkarma/core/database/tables/app_settings_table.dart';
+import 'package:fitkarma/core/database/tables/nutrition_catalog_table.dart';
 import 'package:fitkarma/core/database/tables/profiles_table.dart';
 import 'package:fitkarma/core/database/tables/sync_outbox_table.dart';
 import 'package:fitkarma/core/database/tables/wellness_profiles_table.dart';
@@ -20,12 +22,15 @@ typedef MigrationStepHandler = Future<void> Function(Migrator m, int step);
     LocalWellnessProfiles,
     LocalSyncOutbox,
     LocalAppSettings,
+    LocalNutritionCatalogItems,
+    LocalNutritionCatalogVersions,
   ],
   daos: [
     ProfileDao,
     WellnessProfileDao,
     SyncOutboxDao,
     AppSettingsDao,
+    NutritionCatalogDao,
   ],
 )
 class AppDatabase extends _$AppDatabase {
@@ -79,8 +84,11 @@ class AppDatabase extends _$AppDatabase {
       await _migrationStepOverride(m, step);
       return;
     }
-    // Baseline schemaVersion = 1. Future schema increments add deterministic
-    // step handlers here (e.g., case 2: await m.addColumn(...)).
+    switch (step) {
+      case 2:
+        await m.createTable(localNutritionCatalogItems);
+        await m.createTable(localNutritionCatalogVersions);
+    }
   }
 
   /// Executes [action] inside an ACID database transaction with automatic rollback.
@@ -95,6 +103,8 @@ class AppDatabase extends _$AppDatabase {
       await delete(localWellnessProfiles).go();
       await delete(localSyncOutbox).go();
       await delete(localAppSettings).go();
+      await delete(localNutritionCatalogItems).go();
+      await delete(localNutritionCatalogVersions).go();
     });
   }
 }

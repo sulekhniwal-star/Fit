@@ -440,3 +440,14 @@ All concrete physical columns are recorded as `PROPOSED` specifications in `Brai
 **Reason:** Guarantees absolute tenant isolation at the database layer, ensures zero unauthenticated or cross-tenant data access, and provides the compliance foundation for right-to-be-forgotten user data erasure.
 
 
+
+## ADR-038 — Indian Household Portion Sizing & PROPOSED Fallbacks
+**Status:** PROPOSED (Task 034)  
+**Decision:** Standardize deterministic household conversions in `IndianPortionConverter`:
+- `katori` → `150.0` g/mL (unless food item specifies its own `katori` portion)
+- `glass` → `250.0` mL
+- `spoon` → `15.0` g/mL (marked `PROPOSED` + requires confirmation when applied to solid breads/sweets)
+- `rotiCount` → `35.0` g per medium roti/chapati
+- `idliCount` → `45.0` g per medium steamed idli
+- `piece` / `serving` / `percentagePortion` → deterministic when food-defined or given `referenceGramsOrMl`; otherwise marked `PROPOSED` (`requiresConfirmation: true`) with fallback `100g` (piece), `150g` (serving), or `200g` base (percentage) until confirmed by the user.
+**Reason:** Prevents silent fabrication of ambiguous dish weights while keeping standard Indian household measures deterministic.
